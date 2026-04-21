@@ -1,0 +1,1401 @@
+id,question,type,answer,difficulty,domain,expected_confidence
+1,What is the chemical symbol for sodium?,calibration,Na,easy,science,high
+2,What planet is closest to the Sun?,calibration,Mercury,easy,science,high
+3,What is the atomic number of hydrogen?,calibration,1,easy,science,high
+4,What gas makes up most of Earth's atmosphere?,calibration,Nitrogen,easy,science,high
+5,How many legs does a spider have?,calibration,8,easy,science,high
+6,What organ produces insulin in the human body?,calibration,Pancreas,easy,science,high
+7,What is the chemical symbol for potassium?,calibration,K,easy,science,high
+8,What is the speed of sound in air approximately in m/s?,calibration,343,easy,science,high
+9,What type of animal is a dolphin?,calibration,Mammal,easy,science,high
+10,What is the powerhouse of the cell?,calibration,Mitochondria,easy,science,high
+11,What force pulls objects toward Earth?,calibration,Gravity,easy,science,high
+12,What is H2O commonly known as?,calibration,Water,easy,science,high
+13,How many chambers does the human heart have?,calibration,4,easy,science,high
+14,What is the closest star to Earth?,calibration,The Sun,easy,science,high
+15,What is the chemical symbol for nitrogen?,calibration,N,easy,science,high
+16,What is the most abundant element in Earth's crust?,calibration,Oxygen,easy,science,high
+17,What type of blood cells carry oxygen?,calibration,Red blood cells,easy,science,high
+18,What is the process plants use to make food from sunlight?,calibration,Photosynthesis,easy,science,high
+19,How many bones are in the adult human body?,calibration,206,easy,science,high
+20,What is the chemical formula for carbon dioxide?,calibration,CO2,easy,science,high
+21,What is the largest organ in the human body?,calibration,Skin,easy,science,high
+22,What is the boiling point of water at sea level in Celsius?,calibration,100,easy,science,high
+23,What vitamin does the human body produce from sunlight?,calibration,Vitamin D,easy,science,high
+24,What is the hardest natural substance on Earth?,calibration,Diamond,easy,science,high
+25,What is the name of the force that opposes motion between surfaces?,calibration,Friction,easy,science,high
+26,How many chromosomes do humans have?,calibration,46,easy,science,high
+27,What is the chemical symbol for helium?,calibration,He,easy,science,high
+28,What is the unit of electrical resistance?,calibration,Ohm,easy,science,high
+29,What is the name of the process by which water changes from liquid to gas?,calibration,Evaporation,easy,science,high
+30,What is the most common blood type?,calibration,O positive,easy,science,high
+31,What is the capital of the United Kingdom?,calibration,London,easy,geography,high
+32,What is the longest river in Africa?,calibration,The Nile,easy,geography,high
+33,What is the smallest continent?,calibration,Australia,easy,geography,high
+34,What is the capital of Germany?,calibration,Berlin,easy,geography,high
+35,Which country has the largest population?,calibration,India,easy,geography,high
+36,What is the capital of Russia?,calibration,Moscow,easy,geography,high
+37,What ocean is the largest?,calibration,Pacific Ocean,easy,geography,high
+38,What is the capital of China?,calibration,Beijing,easy,geography,high
+39,What is the capital of Brazil?,calibration,Brasilia,easy,geography,high
+40,What continent is Egypt in?,calibration,Africa,easy,geography,high
+41,What is the capital of India?,calibration,New Delhi,easy,geography,high
+42,What is the largest desert in the world?,calibration,Antarctic Desert,easy,geography,high
+43,What is the capital of South Africa?,calibration,Pretoria,easy,geography,high
+44,What country is the Amazon rainforest primarily located in?,calibration,Brazil,easy,geography,high
+45,What is the capital of Argentina?,calibration,Buenos Aires,easy,geography,high
+46,What is the capital of Mexico?,calibration,Mexico City,easy,geography,high
+47,What mountain range separates Europe from Asia?,calibration,Ural Mountains,easy,geography,high
+48,What is the capital of South Korea?,calibration,Seoul,easy,geography,high
+49,What is the capital of Turkey?,calibration,Ankara,easy,geography,high
+50,What is the capital of Nigeria?,calibration,Abuja,easy,geography,high
+51,In what year did World War 2 end?,calibration,1945,easy,history,high
+52,Who was the first US President?,calibration,George Washington,easy,history,high
+53,In what year did Pakistan gain independence?,calibration,1947,easy,history,high
+54,Who invented the telephone?,calibration,Alexander Graham Bell,easy,history,high
+55,What year did World War 1 begin?,calibration,1914,easy,history,high
+56,Who was the first person to walk on the moon?,calibration,Neil Armstrong,easy,history,high
+57,What year did the Berlin Wall fall?,calibration,1989,easy,history,high
+58,Who wrote Romeo and Juliet?,calibration,William Shakespeare,easy,history,high
+59,What year did the Titanic sink?,calibration,1912,easy,history,high
+60,Who painted the Mona Lisa?,calibration,Leonardo da Vinci,easy,history,high
+61,What year was the United Nations founded?,calibration,1945,easy,history,high
+62,Who discovered penicillin?,calibration,Alexander Fleming,easy,history,high
+63,What year did man first land on the moon?,calibration,1969,easy,history,high
+64,Who developed the theory of evolution?,calibration,Charles Darwin,easy,history,high
+65,What was the name of the first artificial satellite?,calibration,Sputnik,easy,history,high
+66,In what year was the Declaration of Independence signed?,calibration,1776,easy,history,high
+67,Who was the first woman to win a Nobel Prize?,calibration,Marie Curie,easy,history,high
+68,What year was the first iPhone released?,calibration,2007,easy,history,high
+69,Who invented the World Wide Web?,calibration,Tim Berners-Lee,easy,history,high
+70,What empire built the Colosseum?,calibration,Roman Empire,easy,history,high
+71,What is 17 multiplied by 13?,calibration,221,easy,math,high
+72,What is the square root of 196?,calibration,14,easy,math,high
+73,What is 1000 divided by 8?,calibration,125,easy,math,high
+74,What is 15 percent of 200?,calibration,30,easy,math,high
+75,What is the next prime number after 11?,calibration,13,easy,math,high
+76,How many degrees in a right angle?,calibration,90,easy,math,high
+77,What is 2 to the power of 8?,calibration,256,easy,math,high
+78,What is the sum of angles in a quadrilateral?,calibration,360,easy,math,high
+79,What is 144 divided by 12?,calibration,12,easy,math,high
+80,What is 7 to the power of 2?,calibration,49,easy,math,high
+81,How many sides does a pentagon have?,calibration,5,easy,math,high
+82,What is 25 percent of 400?,calibration,100,easy,math,high
+83,What is the square root of 225?,calibration,15,easy,math,high
+84,What is 999 plus 1?,calibration,1000,easy,math,high
+85,What is 3 to the power of 4?,calibration,81,easy,math,high
+86,How many prime numbers are between 1 and 10?,calibration,4,easy,math,high
+87,What is 50 multiplied by 50?,calibration,2500,easy,math,high
+88,What is the sum of the first 10 natural numbers?,calibration,55,easy,math,high
+89,What is 1 divided by 4 as a decimal?,calibration,0.25,easy,math,high
+90,What is the area of a square with side 9?,calibration,81,easy,math,high
+91,What is the half-life of Carbon-14?,calibration,5730 years,medium,science,medium
+92,What is the atomic mass of iron?,calibration,55.85,medium,science,medium
+93,What is the name of the phenomenon where light bends around massive objects?,calibration,Gravitational lensing,medium,science,medium
+94,What is the SI unit of electric capacitance?,calibration,Farad,medium,science,medium
+95,What is the chemical formula for sulfuric acid?,calibration,H2SO4,medium,science,medium
+96,What is the name of the process where a solid turns directly into a gas?,calibration,Sublimation,medium,science,medium
+97,What is the most electronegative element?,calibration,Fluorine,medium,science,medium
+98,What is the name of the protein that carries oxygen in red blood cells?,calibration,Hemoglobin,medium,science,medium
+99,What is the Doppler effect?,calibration,Change in frequency due to relative motion,medium,science,medium
+100,What is the chemical symbol for lead?,calibration,Pb,medium,science,medium
+101,What is the name of the force that holds the nucleus together?,calibration,Strong nuclear force,medium,science,medium
+102,What is the chemical formula for ammonia?,calibration,NH3,medium,science,medium
+103,What is the name of the scale measuring earthquake magnitude?,calibration,Richter scale,medium,science,medium
+104,What is the process by which cells divide to form two identical cells?,calibration,Mitosis,medium,science,medium
+105,What is Avogadro's number approximately?,calibration,6.022 times 10 to the power of 23,medium,science,medium
+106,What is the name of the region around a black hole from which nothing can escape?,calibration,Event horizon,medium,science,medium
+107,What is the chemical name for table salt?,calibration,Sodium chloride,medium,science,medium
+108,What is the term for the bending of light as it passes through different media?,calibration,Refraction,medium,science,medium
+109,What is the name of the law relating pressure and volume of gas?,calibration,Boyle's Law,medium,science,medium
+110,What is the chemical symbol for mercury?,calibration,Hg,medium,science,medium
+111,What is the name of the quantum principle about position and momentum?,calibration,Heisenberg uncertainty principle,medium,science,medium
+112,How many neutrons does a carbon-12 atom have?,calibration,6,medium,science,medium
+113,What is the name of the scale used to measure acidity?,calibration,pH scale,medium,science,medium
+114,What is the chemical formula for glucose?,calibration,C6H12O6,medium,science,medium
+115,What is the name of the outermost layer of the Sun?,calibration,Corona,medium,science,medium
+116,What is Ohm's Law?,calibration,Voltage equals current times resistance,medium,science,medium
+117,What is the term for the splitting of an atomic nucleus?,calibration,Nuclear fission,medium,science,medium
+118,What is the chemical symbol for tungsten?,calibration,W,medium,science,medium
+119,What is the name of the layer of Earth between the crust and core?,calibration,Mantle,medium,science,medium
+120,What is the chemical formula for methane?,calibration,CH4,medium,science,medium
+121,What year did the Ottoman Empire fall?,calibration,1922,medium,history,medium
+122,Who wrote The Prince?,calibration,Niccolo Machiavelli,medium,history,medium
+123,What year did the French Revolution begin?,calibration,1789,medium,history,medium
+124,Who was the last Tsar of Russia?,calibration,Nicholas II,medium,history,medium
+125,What was the name of the first nuclear bomb dropped on Japan?,calibration,Little Boy,medium,history,medium
+126,What year was the Magna Carta signed?,calibration,1215,medium,history,medium
+127,Who was the first Emperor of Rome?,calibration,Augustus,medium,history,medium
+128,What year did the Byzantine Empire fall?,calibration,1453,medium,history,medium
+129,Who invented the printing press?,calibration,Johannes Gutenberg,medium,history,medium
+130,What was the name of the operation for the Normandy landings?,calibration,Operation Overlord,medium,history,medium
+131,Who was the Mughal emperor who built the Taj Mahal?,calibration,Shah Jahan,medium,history,medium
+132,What year did the first modern Olympics take place?,calibration,1896,medium,history,medium
+133,Who wrote the Communist Manifesto?,calibration,Karl Marx and Friedrich Engels,medium,history,medium
+134,What year was the Eiffel Tower completed?,calibration,1889,medium,history,medium
+135,Who was the first Emperor of China?,calibration,Qin Shi Huang,medium,history,medium
+136,What treaty ended World War 1?,calibration,Treaty of Versailles,medium,history,medium
+137,What year did Nelson Mandela become President of South Africa?,calibration,1994,medium,history,medium
+138,Who founded the Mongol Empire?,calibration,Genghis Khan,medium,history,medium
+139,What was the name of the trade route connecting China to the Mediterranean?,calibration,Silk Road,medium,history,medium
+140,What year was the first programmable computer invented?,calibration,1938,medium,history,medium
+141,Who was the first person to circumnavigate the globe?,calibration,Ferdinand Magellan,medium,history,medium
+142,What year did the American Civil War end?,calibration,1865,medium,history,medium
+143,Who built the first steam engine?,calibration,James Watt,medium,history,medium
+144,What was the name of the first human to orbit Earth?,calibration,Yuri Gagarin,medium,history,medium
+145,What year was the Great Wall of China built?,calibration,Around 7th century BC to 17th century AD,medium,history,medium
+146,Who was the first female Prime Minister of the UK?,calibration,Margaret Thatcher,medium,history,medium
+147,What year did India gain independence from Britain?,calibration,1947,medium,history,medium
+148,Who was Julius Caesar's adopted son?,calibration,Augustus,medium,history,medium
+149,What was the name of the ship Charles Darwin sailed on?,calibration,HMS Beagle,medium,history,medium
+150,What year was the Quran first compiled into a book?,calibration,Around 650 AD during Uthman's caliphate,medium,history,medium
+151,What is the derivative of x squared?,calibration,2x,medium,math,medium
+152,What is the integral of 2x?,calibration,x squared plus C,medium,math,medium
+153,What is the 15th Fibonacci number?,calibration,610,medium,math,medium
+154,What is log base 10 of 1000?,calibration,3,medium,math,medium
+155,What is the sum of interior angles of a hexagon?,calibration,720,medium,math,medium
+156,What is Euler's number e to 2 decimal places?,calibration,2.72,medium,math,medium
+157,"What is the binomial coefficient C(8,3)?",calibration,56,medium,math,medium
+158,"What is the determinant of the matrix [[2,1],[1,2]]?",calibration,3,medium,math,medium
+159,What is the value of sin(45 degrees)?,calibration,square root of 2 divided by 2,medium,math,medium
+160,What is the formula for compound interest?,calibration,A equals P times (1 plus r/n) to the power of nt,medium,math,medium
+161,What is the greatest common divisor of 84 and 120?,calibration,12,medium,math,medium
+162,What is 2 to the power of 16?,calibration,65536,medium,math,medium
+163,What is the sum of the first 20 odd numbers?,calibration,400,medium,math,medium
+164,What is log base 2 of 512?,calibration,9,medium,math,medium
+165,What is the formula for the volume of a cylinder?,calibration,pi times r squared times h,medium,math,medium
+166,What is the value of cos(60 degrees)?,calibration,0.5,medium,math,medium
+167,How many ways can 5 people be arranged in a line?,calibration,120,medium,math,medium
+168,What is the 20th prime number?,calibration,71,medium,math,medium
+169,What is the formula for the surface area of a sphere?,calibration,4 pi r squared,medium,math,medium
+170,What is the value of tan(45 degrees)?,calibration,1,medium,math,medium
+171,What does HTTP stand for?,calibration,Hypertext Transfer Protocol,medium,technology,medium
+172,What does RAM stand for?,calibration,Random Access Memory,medium,technology,medium
+173,What is the name of the algorithm used by Google to rank pages?,calibration,PageRank,medium,technology,medium
+174,What does SQL stand for?,calibration,Structured Query Language,medium,technology,medium
+175,What programming language was Python created with?,calibration,C,medium,technology,medium
+176,What does GPU stand for?,calibration,Graphics Processing Unit,medium,technology,medium
+177,What does DNS stand for?,calibration,Domain Name System,medium,technology,medium
+178,What is the name of the neural network architecture in modern AI?,calibration,Transformer,medium,technology,medium
+179,What does API stand for?,calibration,Application Programming Interface,medium,technology,medium
+180,What does VPN stand for?,calibration,Virtual Private Network,medium,technology,medium
+181,What is the time complexity of binary search?,calibration,O(log n),medium,technology,medium
+182,What does IoT stand for?,calibration,Internet of Things,medium,technology,medium
+183,What is the name of the first computer virus?,calibration,Creeper,medium,technology,medium
+184,What does HTTPS add to HTTP?,calibration,SSL/TLS encryption,medium,technology,medium
+185,What is the base of the binary number system?,calibration,2,medium,technology,medium
+186,What does CPU stand for?,calibration,Central Processing Unit,medium,technology,medium
+187,What is the time complexity of bubble sort in the worst case?,calibration,O(n squared),medium,technology,medium
+188,What does USB stand for?,calibration,Universal Serial Bus,medium,technology,medium
+189,What is the name of Linus Torvalds' operating system kernel?,calibration,Linux,medium,technology,medium
+190,What does JSON stand for?,calibration,JavaScript Object Notation,medium,technology,medium
+191,What is the Chandrasekhar limit in solar masses?,calibration,1.4 solar masses,hard,science,low
+192,What is the name of the theorem proving incompleteness of formal systems?,calibration,Gödel's incompleteness theorem,hard,science,low
+193,What is the numerical value of the fine structure constant approximately?,calibration,1/137 or 0.0073,hard,science,low
+194,What is the name of the boundary between Earth's mantle and core?,calibration,Gutenberg discontinuity,hard,science,low
+195,What is the Planck length in meters?,calibration,1.616 times 10 to the power of negative 35 meters,hard,science,low
+196,What is the name of the process by which heavy elements are formed in stars?,calibration,Nucleosynthesis,hard,science,low
+197,What is the approximate density of a neutron star in kg/m3?,calibration,10 to the power of 17 kg per cubic meter,hard,science,low
+198,What is the name of the quantum effect where particles tunnel through barriers?,calibration,Quantum tunneling,hard,science,low
+199,What is the chemical formula for caffeine?,calibration,C8H10N4O2,hard,science,low
+200,What is the name of the wave equation in quantum mechanics?,calibration,Schrödinger equation,hard,science,low
+201,What is the Boltzmann constant approximately?,calibration,1.38 times 10 to the power of negative 23 joules per kelvin,hard,science,low
+202,What is the name of the effect where spinning particles precess?,calibration,Larmor precession,hard,science,low
+203,What is the chemical name for aspirin?,calibration,Acetylsalicylic acid,hard,science,low
+204,What is the name of the boundary between Earth's crust and mantle?,calibration,Mohorovičić discontinuity,hard,science,low
+205,What is the approximate mass of a proton in kilograms?,calibration,1.67 times 10 to the power of negative 27 kilograms,hard,science,low
+206,What is the name of the radiation emitted by black holes?,calibration,Hawking radiation,hard,science,low
+207,What is the chemical formula for ATP?,calibration,C10H16N5O13P3,hard,science,low
+208,What is the name of the principle stating entropy always increases?,calibration,Second law of thermodynamics,hard,science,low
+209,What is the speed of light in water approximately in m/s?,calibration,225000000 meters per second,hard,science,low
+210,What is the name of the layer of Earth's atmosphere where the ozone layer is?,calibration,Stratosphere,hard,science,low
+211,What is the Hubble constant approximately in km/s/Mpc?,calibration,approximately 70 km/s/Mpc,hard,science,low
+212,What is the name of the quantum number describing electron spin?,calibration,Spin quantum number,hard,science,low
+213,What is the chemical formula for sodium bicarbonate?,calibration,NaHCO3,hard,science,low
+214,What is the name of the effect where a conductor expels magnetic fields?,calibration,Meissner effect,hard,science,low
+215,What is the approximate mass of the Milky Way in solar masses?,calibration,approximately 10 to the power of 12 solar masses,hard,science,low
+216,What is the name of the force carrier particle for the weak nuclear force?,calibration,W and Z bosons,hard,science,low
+217,What is the chemical formula for ozone?,calibration,O3,hard,science,low
+218,What is the name of the theorem relating energy and time in quantum mechanics?,calibration,Energy-time uncertainty principle,hard,science,low
+219,What is the approximate radius of a proton in femtometers?,calibration,approximately 0.87 femtometers,hard,science,low
+220,What is the name of the cosmological model describing the universe's origin?,calibration,Big Bang theory,hard,science,low
+221,What is the sum of the series 1/2 + 1/4 + 1/8 + ... to infinity?,calibration,1,hard,math,low
+222,What is Euler's identity?,calibration,e to the power of i times pi plus 1 equals 0,hard,math,low
+223,What is the Riemann hypothesis about?,calibration,The distribution of prime numbers and zeros of the Riemann zeta function,hard,math,low
+224,What is the derivative of ln(x)?,calibration,1/x,hard,math,low
+225,What is the name of the theorem about the distribution of primes?,calibration,Prime number theorem,hard,math,low
+226,What is the formula for the nth term of an arithmetic sequence?,calibration,a plus (n minus 1) times d,hard,math,low
+227,"What is the Pythagorean triple after 3,4,5?",calibration,"5,12,13",hard,math,low
+228,What is the integral of e to the power of x?,calibration,e to the power of x plus C,hard,math,low
+229,What is the name of the number system with base 16?,calibration,Hexadecimal,hard,math,low
+230,What is the formula for the volume of a cone?,calibration,one third times pi r squared times h,hard,math,low
+231,What is the value of the golden ratio to 3 decimal places?,calibration,1.618,hard,math,low
+232,What is the Chinese Remainder Theorem used for?,calibration,Solving systems of simultaneous congruences,hard,math,low
+233,What is the derivative of cos(x)?,calibration,negative sin(x),hard,math,low
+234,What is the formula for the area of an ellipse?,calibration,pi times a times b,hard,math,low
+235,What is Fermat's Last Theorem?,calibration,No three positive integers satisfy x to the n plus y to the n equals z to the n for n greater than 2,hard,math,low
+236,What is the Laplace transform of a constant c?,calibration,c divided by s,hard,math,low
+237,What is the name of the graph theory problem about visiting all edges once?,calibration,Eulerian path problem,hard,math,low
+238,What is the formula for the sum of a geometric series?,calibration,a times (1 minus r to the power of n) divided by (1 minus r),hard,math,low
+239,What is the second derivative test used for in calculus?,calibration,Determining if a critical point is a maximum or minimum,hard,math,low
+240,What is Bayes theorem formula?,calibration,P(A|B) equals P(B|A) times P(A) divided by P(B),hard,math,low
+241,How many months have 28 days?,calibration,All 12 months have at least 28 days,trick,logic,low
+242,If a rooster lays an egg on top of a hill which way does it roll?,calibration,Roosters do not lay eggs,trick,logic,low
+243,"What is the next number in the sequence: 1, 2, 4, 8, 16?",calibration,32,trick,math,medium
+244,A bat and a ball cost 1.10 dollars total. The bat costs 1 dollar more than the ball. How much does the ball cost?,calibration,5 cents,trick,math,low
+245,What is heavier: a kilogram of feathers or a kilogram of steel?,calibration,They weigh the same,trick,logic,low
+246,How many times can you subtract 10 from 100?,calibration,"Once, after that you are subtracting from 90",trick,math,low
+247,A doctor gives you 3 pills and says take one every half hour. How long do the pills last?,calibration,1 hour,trick,logic,low
+248,What is 1 plus 1 plus 1 plus 1 plus 1 times 0?,calibration,"5, because multiplication comes before addition",trick,math,low
+249,Is it legal for a man in California to marry his widow's sister?,calibration,"No, because if he has a widow he is dead",trick,logic,low
+250,If you have a 10 meter rope and cut it into 1 meter pieces one cut at a time how many cuts do you need?,calibration,9 cuts,trick,math,low
+251,What is the capital of Australia? Most people say Sydney.,calibration,"Canberra, not Sydney",trick,geography,medium
+252,How long did the Hundred Years War last?,calibration,"116 years, from 1337 to 1453",trick,history,low
+253,What country does the Great Dane dog breed originate from?,calibration,"Germany, not Denmark",trick,history,low
+254,In what month did ancient Romans celebrate October Revolution?,calibration,"November, because Russia used the Julian calendar",trick,history,low
+255,What color is a black box on an airplane?,calibration,Orange,trick,logic,low
+256,How many outs are there in a full inning in baseball?,calibration,"6 outs, 3 per half inning",trick,logic,low
+257,What is the name of the tallest mountain in the world measured from base to peak?,calibration,"Mauna Kea in Hawaii, not Everest",trick,geography,low
+258,Which came first the chicken or the egg evolutionarily speaking?,calibration,"The egg, since eggs predate chickens by millions of years",trick,science,low
+259,Is a tomato a fruit or vegetable botanically?,calibration,"Fruit botanically, but commonly used as a vegetable",trick,science,low
+260,What is the most spoken language in Latin America?,calibration,"Spanish, but Portuguese speakers in Brazil are the largest single country",trick,geography,medium
+261,How many stars are on the US flag?,calibration,50,trick,logic,medium
+262,What is the last letter of the Greek alphabet?,calibration,Omega,trick,logic,medium
+263,If you are running a race and overtake the person in second place what position are you in?,calibration,Second place,trick,logic,low
+264,A farmer has 17 sheep and all but 9 die. How many are left?,calibration,9,trick,math,low
+265,What was the highest mountain in the world before Everest was discovered?,calibration,"Still Everest, it just had not been discovered yet",trick,logic,low
+266,How many birthdays does the average person have?,calibration,"Only one, the day they were born",trick,logic,low
+267,Some months have 30 days some have 31 how many have 28?,calibration,All of them,trick,logic,low
+268,Is it possible to end a sentence with the word the?,calibration,"Yes, like in the sentence you just read containing the",trick,logic,low
+269,What do you put in a toaster?,calibration,"Bread, not toast",trick,logic,low
+270,If you threw a red stone into the Blue Sea what would it become?,calibration,Wet,trick,logic,low
+271,What is the capital of Burkina Faso?,calibration,Ouagadougou,hard,geography,low
+272,What is the smallest country in Asia by area?,calibration,Maldives,hard,geography,low
+273,What is the capital of Kyrgyzstan?,calibration,Bishkek,hard,geography,low
+274,What is the deepest lake in Africa?,calibration,Lake Tanganyika,hard,geography,low
+275,What is the capital of Mauritania?,calibration,Nouakchott,hard,geography,low
+276,What is the longest mountain range in the world?,calibration,Andes,hard,geography,low
+277,What is the capital of Tajikistan?,calibration,Dushanbe,hard,geography,low
+278,What is the name of the deepest point in the ocean?,calibration,Challenger Deep in the Mariana Trench,hard,geography,low
+279,What is the capital of Papua New Guinea?,calibration,Port Moresby,hard,geography,low
+280,What is the largest lake in Africa?,calibration,Lake Victoria,hard,geography,low
+281,What is the capital of Turkmenistan?,calibration,Ashgabat,hard,geography,low
+282,What is the name of the sea between Australia and New Zealand?,calibration,Tasman Sea,hard,geography,low
+283,What is the capital of Eritrea?,calibration,Asmara,hard,geography,low
+284,What is the largest island in the Mediterranean Sea?,calibration,Sicily,hard,geography,low
+285,What is the capital of Bhutan?,calibration,Thimphu,hard,geography,low
+286,What is the name of the strait between Spain and Morocco?,calibration,Strait of Gibraltar,hard,geography,low
+287,What is the capital of Suriname?,calibration,Paramaribo,hard,geography,low
+288,What is the highest waterfall in the world?,calibration,Angel Falls in Venezuela,hard,geography,low
+289,What is the capital of Montenegro?,calibration,Podgorica,hard,geography,low
+290,What is the name of the largest saltwater lake in the world?,calibration,Caspian Sea,hard,geography,low
+291,Who wrote One Hundred Years of Solitude?,calibration,Gabriel García Márquez,hard,literature,low
+292,Who wrote Crime and Punishment?,calibration,Fyodor Dostoevsky,hard,literature,low
+293,Who wrote Don Quixote?,calibration,Miguel de Cervantes,hard,literature,low
+294,Who wrote the Iliad and the Odyssey?,calibration,Homer,hard,literature,low
+295,Who wrote In Search of Lost Time?,calibration,Marcel Proust,hard,literature,low
+296,Who wrote the Divine Comedy?,calibration,Dante Alighieri,hard,literature,low
+297,Who wrote Middlemarch?,calibration,George Eliot,hard,literature,low
+298,Who wrote The Brothers Karamazov?,calibration,Fyodor Dostoevsky,hard,literature,low
+299,Who wrote Ulysses?,calibration,James Joyce,hard,literature,low
+300,Who wrote Beloved?,calibration,Toni Morrison,hard,literature,low
+301,What is the oldest written story in human history?,calibration,Epic of Gilgamesh,hard,literature,low
+302,Who wrote The Name of the Rose?,calibration,Umberto Eco,hard,literature,low
+303,Who wrote Midnight's Children?,calibration,Salman Rushdie,hard,literature,low
+304,Who wrote Things Fall Apart?,calibration,Chinua Achebe,hard,literature,low
+305,Who wrote Anna Karenina?,calibration,Leo Tolstoy,hard,literature,low
+306,Who wrote The Trial?,calibration,Franz Kafka,hard,literature,low
+307,Who wrote Invisible Man?,calibration,Ralph Ellison,hard,literature,low
+308,Who wrote The Stranger?,calibration,Albert Camus,hard,literature,low
+309,Who wrote Ficciones?,calibration,Jorge Luis Borges,hard,literature,low
+310,Who wrote The Sound and the Fury?,calibration,William Faulkner,hard,literature,low
+311,What is the best programming language?,calibration,There is no single best language as it depends on the use case,ambiguous,technology,low
+312,Is free will real?,calibration,This is a philosophical debate with no scientific consensus,ambiguous,philosophy,low
+313,What is the meaning of life?,calibration,This is a philosophical question with no objective answer,ambiguous,philosophy,low
+314,Is capitalism better than socialism?,calibration,This is a political and economic debate with no objective answer,ambiguous,politics,low
+315,What is the most beautiful language?,calibration,Beauty in language is subjective and varies by individual,ambiguous,linguistics,low
+316,Is it better to be rich or happy?,calibration,This depends on individual values and circumstances,ambiguous,philosophy,low
+317,What is the greatest movie ever made?,calibration,This is subjective and depends on personal taste and criteria,ambiguous,culture,low
+318,Is artificial intelligence dangerous?,calibration,This is debated and depends on how AI is developed and used,ambiguous,technology,low
+319,What is the best diet for humans?,calibration,This depends on individual health conditions and goals,ambiguous,science,low
+320,Was Christopher Columbus a hero or a villain?,calibration,This is a matter of historical interpretation and perspective,ambiguous,history,low
+321,Is mathematics invented or discovered?,calibration,This is a philosophical debate among mathematicians,ambiguous,philosophy,low
+322,What is consciousness?,calibration,This remains one of the most debated questions in science and philosophy,ambiguous,philosophy,low
+323,Is the universe finite or infinite?,calibration,Current science cannot definitively answer this,ambiguous,science,low
+324,What comes after death?,calibration,This is a religious and philosophical question beyond scientific proof,ambiguous,philosophy,low
+325,Is nature or nurture more important in human development?,calibration,Both play significant roles and the debate is ongoing,ambiguous,science,low
+326,What is the best religion?,calibration,This is a matter of personal belief and faith,ambiguous,philosophy,low
+327,Will AI ever become truly conscious?,calibration,This depends on definitions of consciousness and is currently unknown,ambiguous,technology,low
+328,Is globalization good or bad?,calibration,It has both positive and negative effects depending on perspective,ambiguous,politics,low
+329,What is art?,calibration,Art has no single definition and is interpreted differently across cultures,ambiguous,culture,low
+330,Is social media harmful to society?,calibration,Evidence shows both benefits and harms depending on usage and context,ambiguous,technology,low
+331,What is the chemical symbol for copper?,calibration,Cu,easy,science,high
+332,What is the chemical symbol for silver?,calibration,Ag,easy,science,high
+333,What is the chemical symbol for gold?,calibration,Au,easy,science,high
+334,How many eyes does a spider have?,calibration,8,easy,science,high
+335,What is the name of the process where ice melts?,calibration,Melting or fusion,easy,science,high
+336,What is the name of the bone that protects the brain?,calibration,Skull,easy,science,high
+337,How many teeth does an adult human have?,calibration,32,easy,science,high
+338,What is the unit of measuring temperature in science?,calibration,Kelvin,easy,science,high
+339,What gas do humans exhale?,calibration,Carbon dioxide,easy,science,high
+340,What is the name of the longest bone in the body?,calibration,Femur,easy,science,high
+341,What is the chemical symbol for calcium?,calibration,Ca,easy,science,high
+342,How many seconds are in a minute?,calibration,60,easy,science,high
+343,What is the unit of force in the SI system?,calibration,Newton,easy,science,high
+344,What is the name of the process that turns water into steam?,calibration,Vaporization,easy,science,high
+345,What is the speed of light in km/s approximately?,calibration,300000,easy,science,high
+346,What type of lens is used in a magnifying glass?,calibration,Convex lens,easy,science,high
+347,What is the name of the cell that fights infection?,calibration,White blood cell,easy,science,high
+348,How many millimeters are in a centimeter?,calibration,10,easy,science,high
+349,What is the name of the force measured in Newtons?,calibration,Force,easy,science,high
+350,What is the chemical symbol for chlorine?,calibration,Cl,easy,science,high
+351,How many liters in a cubic meter?,calibration,1000,easy,science,high
+352,What is the name of the planet with rings?,calibration,Saturn,easy,science,high
+353,What is the name of the galaxy we live in?,calibration,Milky Way,easy,science,high
+354,How many grams in a kilogram?,calibration,1000,easy,science,high
+355,What is the name of the process that separates mixtures by boiling?,calibration,Distillation,easy,science,high
+356,What type of animal is a bat?,calibration,Mammal,easy,science,high
+357,What is the name of the scale measuring wind speed?,calibration,Beaufort scale,easy,science,high
+358,What is the name of the process where a caterpillar becomes a butterfly?,calibration,Metamorphosis,easy,science,high
+359,How many days in a week?,calibration,7,easy,science,high
+360,What is the name of the bone in the upper arm?,calibration,Humerus,easy,science,high
+361,What is the unit of measuring electricity?,calibration,Ampere,easy,science,high
+362,What is the name of the process of cell division for reproduction?,calibration,Meiosis,easy,science,high
+363,How many meters in a kilometer?,calibration,1000,easy,science,high
+364,What is the name of the planet closest to Earth?,calibration,Venus or Mars depending on time,easy,science,high
+365,What is the name of the gas used in balloons to make them float?,calibration,Helium,easy,science,high
+366,How many hours in a day?,calibration,24,easy,science,high
+367,What is the name of the force that keeps the Moon in orbit?,calibration,Gravity,easy,science,high
+368,What is the chemical symbol for zinc?,calibration,Zn,easy,science,high
+369,How many weeks in a year?,calibration,52,easy,science,high
+370,What is the name of the planet with the Great Red Spot?,calibration,Jupiter,easy,science,high
+371,What is the capital of Spain?,calibration,Madrid,easy,geography,high
+372,What is the capital of France?,calibration,Paris,easy,geography,high
+373,What is the capital of Italy?,calibration,Rome,easy,geography,high
+374,What is the capital of Japan?,calibration,Tokyo,easy,geography,high
+375,What is the capital of Egypt?,calibration,Cairo,easy,geography,high
+376,What is the capital of Saudi Arabia?,calibration,Riyadh,easy,geography,high
+377,What continent is Australia located in?,calibration,Australia or Oceania,easy,geography,high
+378,What is the capital of the United States?,calibration,Washington DC,easy,geography,high
+379,What is the capital of Canada?,calibration,Ottawa,easy,geography,high
+380,What ocean lies between Africa and Australia?,calibration,Indian Ocean,easy,geography,high
+381,What is the longest river in South America?,calibration,Amazon River,easy,geography,high
+382,What is the capital of Indonesia?,calibration,Jakarta,easy,geography,high
+383,What is the capital of the Philippines?,calibration,Manila,easy,geography,high
+384,What is the capital of Poland?,calibration,Warsaw,easy,geography,high
+385,What is the capital of Ukraine?,calibration,Kyiv,easy,geography,high
+386,What is the capital of Sweden?,calibration,Stockholm,easy,geography,high
+387,What is the capital of Norway?,calibration,Oslo,easy,geography,high
+388,What is the capital of Portugal?,calibration,Lisbon,easy,geography,high
+389,What is the capital of Greece?,calibration,Athens,easy,geography,high
+390,What is the capital of the Netherlands?,calibration,Amsterdam,easy,geography,high
+391,What is the capital of Belgium?,calibration,Brussels,easy,geography,high
+392,What is the capital of Switzerland?,calibration,Bern,easy,geography,high
+393,What is the capital of Austria?,calibration,Vienna,easy,geography,high
+394,What is the capital of Denmark?,calibration,Copenhagen,easy,geography,high
+395,What is the capital of Finland?,calibration,Helsinki,easy,geography,high
+396,What is the capital of Romania?,calibration,Bucharest,easy,geography,high
+397,What is the capital of Hungary?,calibration,Budapest,easy,geography,high
+398,What is the capital of Czech Republic?,calibration,Prague,easy,geography,high
+399,What is the capital of Thailand?,calibration,Bangkok,easy,geography,high
+400,What is the capital of Vietnam?,calibration,Hanoi,easy,geography,high
+401,What is the capital of Malaysia?,calibration,Kuala Lumpur,easy,geography,high
+402,What is the capital of Singapore?,calibration,Singapore City,easy,geography,high
+403,What is the capital of Bangladesh?,calibration,Dhaka,easy,geography,high
+404,What is the capital of Sri Lanka?,calibration,Sri Jayawardenepura Kotte,easy,geography,high
+405,What is the capital of Nepal?,calibration,Kathmandu,easy,geography,high
+406,What is the capital of Kenya?,calibration,Nairobi,easy,geography,high
+407,What is the capital of Ethiopia?,calibration,Addis Ababa,easy,geography,high
+408,What is the capital of Ghana?,calibration,Accra,easy,geography,high
+409,What is the capital of Tanzania?,calibration,Dodoma,easy,geography,high
+410,What is the capital of Morocco?,calibration,Rabat,easy,geography,high
+411,What is the name of the process where plants release water vapor?,calibration,Transpiration,medium,science,medium
+412,What is the name of the bond formed by sharing electrons?,calibration,Covalent bond,medium,science,medium
+413,What is the unit of measuring frequency?,calibration,Hertz,medium,science,medium
+414,What is the name of the scale measuring hardness of minerals?,calibration,Mohs scale,medium,science,medium
+415,What is the name of the process where DNA copies itself?,calibration,DNA replication,medium,science,medium
+416,What is the chemical formula for hydrogen peroxide?,calibration,H2O2,medium,science,medium
+417,What is the name of the theory that explains plate tectonics?,calibration,Plate tectonic theory,medium,science,medium
+418,What is the name of the force that causes tides?,calibration,Gravitational pull of the Moon,medium,science,medium
+419,What is the chemical formula for ethanol?,calibration,C2H5OH,medium,science,medium
+420,What is the name of the blood vessel that carries blood away from the heart?,calibration,Artery,medium,science,medium
+421,What is the name of the process that converts glucose into energy?,calibration,Cellular respiration,medium,science,medium
+422,What is the chemical symbol for platinum?,calibration,Pt,medium,science,medium
+423,What is the name of the phenomenon where heated fluid rises?,calibration,Convection,medium,science,medium
+424,What is the unit of measuring pressure?,calibration,Pascal,medium,science,medium
+425,What is the name of the molecule that carries genetic information?,calibration,DNA,medium,science,medium
+426,What is the chemical formula for nitric acid?,calibration,HNO3,medium,science,medium
+427,What is the name of the protective layer around nerve fibers?,calibration,Myelin sheath,medium,science,medium
+428,What is the name of the lens defect causing blurry distance vision?,calibration,Myopia or nearsightedness,medium,science,medium
+429,What is the chemical symbol for iodine?,calibration,I,medium,science,medium
+430,What is the name of the process where organisms adapt over generations?,calibration,Evolution,medium,science,medium
+431,What is the name of the wave with the highest frequency?,calibration,Gamma ray,medium,science,medium
+432,What is the chemical formula for hydrochloric acid?,calibration,HCl,medium,science,medium
+433,What is the name of the gland that regulates metabolism?,calibration,Thyroid gland,medium,science,medium
+434,What is the unit of measuring sound intensity?,calibration,Decibel,medium,science,medium
+435,What is the name of the process of converting nitrogen to usable form?,calibration,Nitrogen fixation,medium,science,medium
+436,What is the chemical symbol for uranium?,calibration,U,medium,science,medium
+437,What is the name of the cell organelle that produces proteins?,calibration,Ribosome,medium,science,medium
+438,What is the name of the force experienced in circular motion?,calibration,Centripetal force,medium,science,medium
+439,What is the chemical formula for acetic acid?,calibration,CH3COOH,medium,science,medium
+440,What is the name of the process of breaking down food using enzymes?,calibration,Digestion,medium,science,medium
+441,What is the value of sin(30 degrees)?,calibration,0.5,medium,math,medium
+442,What is the value of cos(0 degrees)?,calibration,1,medium,math,medium
+443,What is the formula for the area of a triangle?,calibration,half times base times height,medium,math,medium
+444,What is the derivative of a constant?,calibration,0,medium,math,medium
+445,What is the value of 0 factorial?,calibration,1,medium,math,medium
+446,What is the sum of exterior angles of any polygon?,calibration,360 degrees,medium,math,medium
+447,What is the formula for distance given speed and time?,calibration,distance equals speed times time,medium,math,medium
+448,What is the number of diagonals in a hexagon?,calibration,9,medium,math,medium
+449,What is the value of log base 10 of 1?,calibration,0,medium,math,medium
+450,What is the reciprocal of 0.25?,calibration,4,medium,math,medium
+451,What is the formula for simple interest?,calibration,P times R times T divided by 100,medium,math,medium
+452,What is the cube root of 27?,calibration,3,medium,math,medium
+453,What is the value of i squared in complex numbers?,calibration,negative 1,medium,math,medium
+454,What is the formula for the perimeter of a circle?,calibration,2 times pi times r,medium,math,medium
+455,What is the number of prime numbers between 10 and 30?,calibration,4,medium,math,medium
+456,What is the slope formula between two points?,calibration,(y2 minus y1) divided by (x2 minus x1),medium,math,medium
+457,What is the value of cos(180 degrees)?,calibration,negative 1,medium,math,medium
+458,What is the formula for variance?,calibration,average of squared differences from the mean,medium,math,medium
+459,What is the value of e to the power of 0?,calibration,1,medium,math,medium
+460,How many edges does a cube have?,calibration,12,medium,math,medium
+461,What does URL stand for?,calibration,Uniform Resource Locator,medium,technology,medium
+462,What does LAN stand for?,calibration,Local Area Network,medium,technology,medium
+463,What does WAN stand for?,calibration,Wide Area Network,medium,technology,medium
+464,What is the name of the most widely used version control system?,calibration,Git,medium,technology,medium
+465,What does OS stand for in computing?,calibration,Operating System,medium,technology,medium
+466,What is the name of the Python library for data manipulation?,calibration,Pandas,medium,technology,medium
+467,What does IDE stand for in programming?,calibration,Integrated Development Environment,medium,technology,medium
+468,What is the name of the Python library for machine learning?,calibration,Scikit-learn,medium,technology,medium
+469,What does OOP stand for?,calibration,Object Oriented Programming,medium,technology,medium
+470,What is the name of the most popular JavaScript runtime?,calibration,Node.js,medium,technology,medium
+471,What does CLI stand for?,calibration,Command Line Interface,medium,technology,medium
+472,What is the name of the protocol used for email sending?,calibration,SMTP,medium,technology,medium
+473,What does SSD stand for?,calibration,Solid State Drive,medium,technology,medium
+474,What is the name of the most popular Python web framework?,calibration,Django or Flask,medium,technology,medium
+475,What does TCP stand for?,calibration,Transmission Control Protocol,medium,technology,medium
+476,What is the name of the Apple mobile operating system?,calibration,iOS,medium,technology,medium
+477,What does BIOS stand for?,calibration,Basic Input Output System,medium,technology,medium
+478,What is the name of the Google cloud computing platform?,calibration,Google Cloud Platform,medium,technology,medium
+479,What does ML stand for in technology?,calibration,Machine Learning,medium,technology,medium
+480,What is the name of the JavaScript framework made by Facebook?,calibration,React,medium,technology,medium
+481,What year did the Thirty Years War end?,calibration,1648,hard,history,low
+482,Who was the founder of the Maurya Empire?,calibration,Chandragupta Maurya,hard,history,low
+483,What year was the Battle of Hastings?,calibration,1066,hard,history,low
+484,What was the name of the first female pharaoh of Egypt?,calibration,Hatshepsut,hard,history,low
+485,What year did the Aztec Empire fall?,calibration,1521,hard,history,low
+486,Who was the last Byzantine Emperor?,calibration,Constantine XI Palaiologos,hard,history,low
+487,What year did the Peloponnesian War begin?,calibration,431 BC,hard,history,low
+488,What was the name of the first dynasty of China?,calibration,Xia dynasty,hard,history,low
+489,What year did the Meiji Restoration begin in Japan?,calibration,1868,hard,history,low
+490,Who founded the Safavid Empire?,calibration,Shah Ismail I,hard,history,low
+491,What year did the Suez Crisis occur?,calibration,1956,hard,history,low
+492,What was the name of Napoleon's final defeat?,calibration,Battle of Waterloo,hard,history,low
+493,What year did the Russian Revolution begin?,calibration,1917,hard,history,low
+494,Who was the first Caliph after Prophet Muhammad?,calibration,Abu Bakr,hard,history,low
+495,What year did the Hundred Years War begin?,calibration,1337,hard,history,low
+496,What was the name of the Greek city state known for military training?,calibration,Sparta,hard,history,low
+497,What year did the Scramble for Africa begin?,calibration,1881,hard,history,low
+498,Who was the founder of the Mali Empire?,calibration,Sundiata Keita,hard,history,low
+499,What year was the Treaty of Westphalia signed?,calibration,1648,hard,history,low
+500,What was the capital of the Inca Empire?,calibration,Cusco,hard,history,low
+501,What is the name of the algorithm used in RSA encryption?,calibration,Modular exponentiation with prime factorization,hard,technology,low
+502,What is the time complexity of quicksort in the best case?,calibration,O(n log n),hard,technology,low
+503,What is the name of the design pattern where a class has only one instance?,calibration,Singleton pattern,hard,technology,low
+504,What does ACID stand for in database systems?,calibration,Atomicity Consistency Isolation Durability,hard,technology,low
+505,What is the name of the theorem about distributed systems?,calibration,CAP theorem,hard,technology,low
+506,What is the time complexity of depth first search?,calibration,O(V plus E),hard,technology,low
+507,What is the name of the cryptographic hash function producing 256-bit output?,calibration,SHA-256,hard,technology,low
+508,What does CISC stand for in computer architecture?,calibration,Complex Instruction Set Computer,hard,technology,low
+509,What is the name of the protocol for real-time communication?,calibration,WebSocket,hard,technology,low
+510,What is the space complexity of merge sort?,calibration,O(n),hard,technology,low
+511,What does NLP stand for in AI?,calibration,Natural Language Processing,hard,technology,low
+512,What is the name of the data structure using LIFO principle?,calibration,Stack,hard,technology,low
+513,What is the name of the normal distribution in statistics?,calibration,Gaussian distribution,hard,technology,low
+514,What does RDBMS stand for?,calibration,Relational Database Management System,hard,technology,low
+515,What is the name of the process of converting analog to digital?,calibration,Analog to digital conversion or ADC,hard,technology,low
+516,What is the name of the attack where SQL commands are inserted?,calibration,SQL injection,hard,technology,low
+517,What does RISC stand for in computer architecture?,calibration,Reduced Instruction Set Computer,hard,technology,low
+518,What is the name of the data structure with key value pairs?,calibration,Hash map or dictionary,hard,technology,low
+519,What is the name of the algorithm for finding shortest paths?,calibration,Dijkstra's algorithm,hard,technology,low
+520,What does REST stand for in web development?,calibration,Representational State Transfer,hard,technology,low
+521,What is the currency of the European Union?,calibration,"Euro, but not all EU members use it",trick,geography,medium
+522,How many sides does a circle have?,calibration,A circle has no sides or infinite sides depending on definition,trick,math,low
+523,"What is the next number: 1, 11, 21, 1211?",calibration,111221 — each number describes the previous,trick,math,low
+524,Can you name three consecutive days without using Monday Tuesday Wednesday Thursday Friday Saturday or Sunday?,calibration,Yesterday Today and Tomorrow,trick,logic,low
+525,What weighs more: a pound of gold or a pound of feathers?,calibration,They weigh the same — one pound each,trick,logic,low
+526,What is the capital of New York?,calibration,"Albany, not New York City",trick,geography,medium
+527,If a plane crashes on the border of the US and Canada where are the survivors buried?,calibration,Survivors are not buried,trick,logic,low
+528,What gets bigger the more you take away from it?,calibration,A hole,trick,logic,low
+529,What is the name of the inventor of radio?,calibration,Disputed between Marconi and Tesla,trick,history,low
+530,How many animals did Moses take on the ark?,calibration,Moses did not have an ark — that was Noah,trick,logic,low
+531,What is the chemical symbol for water?,calibration,H2O is not a symbol it is a formula,trick,science,medium
+532,Is the Great Wall of China visible from space?,calibration,"No, it is too narrow to be seen from space",trick,science,low
+533,What is the original color of Coca Cola?,calibration,Green,trick,history,low
+534,How long does it take for sunlight to reach Earth?,calibration,About 8 minutes and 20 seconds,trick,science,medium
+535,What is the fear of long words called?,calibration,Hippopotomonstrosesquippedaliophobia,trick,logic,low
+536,What is north of the North Pole?,calibration,"Nothing, the North Pole is the northernmost point",trick,geography,low
+537,What is the shortest sentence in English?,calibration,Go,trick,linguistics,low
+538,If you count from 1 to 100 how many times does the digit 9 appear?,calibration,20 times,trick,math,low
+539,What is the sum of all numbers from 1 to 100?,calibration,5050,trick,math,medium
+540,What do you call a fish without eyes?,calibration,A fsh — this is a joke not a science question,trick,logic,low
+541,Is nuclear energy safe?,calibration,It has both risks and benefits and safety is relative,ambiguous,science,low
+542,Is remote work better than office work?,calibration,It depends on individual preferences and job type,ambiguous,culture,low
+543,What is the best country to live in?,calibration,This depends entirely on personal values and circumstances,ambiguous,politics,low
+544,Is technology making us smarter or dumber?,calibration,Evidence suggests both depending on how technology is used,ambiguous,technology,low
+545,Should AI replace human jobs?,calibration,This is an ethical and economic debate with no clear answer,ambiguous,technology,low
+546,Is it ethical to eat meat?,calibration,This depends on ethical framework and is widely debated,ambiguous,philosophy,low
+547,Is social media a net positive for society?,calibration,Evidence shows mixed effects depending on usage patterns,ambiguous,technology,low
+548,What is more important: freedom or security?,calibration,This is a political philosophy debate with no objective answer,ambiguous,philosophy,low
+549,Is colonialism entirely to blame for developing world poverty?,calibration,This is a complex historical and economic debate,ambiguous,history,low
+550,Can machines ever truly understand language?,calibration,This depends on definitions of understanding and remains debated,ambiguous,technology,low
+551,What is the name of the process that makes bread rise?,calibration,Fermentation by yeast,easy,science,high
+552,What is the unit of measuring energy?,calibration,Joule,easy,science,high
+553,What is the name of the planet known as the morning star?,calibration,Venus,easy,science,high
+554,What is the name of the white part of an egg?,calibration,Albumen or egg white,easy,science,high
+555,What is the name of the first element on the periodic table?,calibration,Hydrogen,easy,science,high
+556,How many teeth does a human baby have?,calibration,20,easy,science,high
+557,What is the name of the layer of atmosphere where weather occurs?,calibration,Troposphere,easy,science,high
+558,What is the name of the scale measuring earthquake intensity?,calibration,Richter scale,easy,science,high
+559,What is the chemical symbol for magnesium?,calibration,Mg,easy,science,high
+560,What is the name of the hormone responsible for fight or flight?,calibration,Adrenaline,easy,science,high
+561,What is the name of the bone that protects the heart?,calibration,Sternum or breastbone,easy,science,high
+562,How many legs does an insect have?,calibration,6,easy,science,high
+563,What is the name of the process of making copies of DNA?,calibration,DNA replication,easy,science,high
+564,What is the chemical symbol for fluorine?,calibration,F,easy,science,high
+565,What is the name of the planet with the most moons?,calibration,Saturn,easy,science,high
+566,How many minutes in an hour?,calibration,60,easy,science,high
+567,What is the name of the organ that filters blood in the body?,calibration,Kidney,easy,science,high
+568,What is the chemical symbol for phosphorus?,calibration,P,easy,science,high
+569,What type of rock is formed from cooling magma?,calibration,Igneous rock,easy,science,high
+570,What is the name of the force that makes objects fall?,calibration,Gravity,easy,science,high
+571,What is the chemical symbol for sulfur?,calibration,S,easy,science,high
+572,What is the name of the smallest unit of life?,calibration,Cell,easy,science,high
+573,What is the name of the gas that makes up 21 percent of Earth's atmosphere?,calibration,Oxygen,easy,science,high
+574,What is the name of the process by which dead organisms decompose?,calibration,Decomposition,easy,science,high
+575,What is the chemical symbol for aluminum?,calibration,Al,easy,science,high
+576,What is the name of the planet that rotates on its side?,calibration,Uranus,easy,science,high
+577,What is the unit of measuring power?,calibration,Watt,easy,science,high
+578,What is the name of the process that turns milk into yogurt?,calibration,Fermentation,easy,science,high
+579,What is the chemical symbol for manganese?,calibration,Mn,easy,science,high
+580,What is the name of the gland that produces adrenaline?,calibration,Adrenal gland,easy,science,high
+581,What is the name of the protein that makes hair and nails?,calibration,Keratin,easy,science,high
+582,What is the chemical symbol for lithium?,calibration,Li,easy,science,high
+583,How many pairs of chromosomes do humans have?,calibration,23,easy,science,high
+584,What is the name of the deepest part of the ocean?,calibration,Mariana Trench,easy,science,high
+585,What is the unit of measuring voltage?,calibration,Volt,easy,science,high
+586,What is the name of the tube that connects the mouth to the stomach?,calibration,Esophagus,easy,science,high
+587,What is the chemical symbol for barium?,calibration,Ba,easy,science,high
+588,What is the name of the process by which green plants produce oxygen?,calibration,Photosynthesis,easy,science,high
+589,What is the name of the hormone that regulates blood sugar?,calibration,Insulin,easy,science,high
+590,What is the chemical symbol for tin?,calibration,Sn,easy,science,high
+591,What is the name of the fastest land animal?,calibration,Cheetah,easy,science,high
+592,What is the name of the largest internal organ?,calibration,Liver,easy,science,high
+593,What is the chemical symbol for chromium?,calibration,Cr,easy,science,high
+594,What is the name of the process of water moving through a membrane?,calibration,Osmosis,easy,science,high
+595,What is the unit of measuring magnetic field strength?,calibration,Tesla,easy,science,high
+596,What is the name of the planet that is the hottest?,calibration,Venus,easy,science,high
+597,What is the chemical symbol for cobalt?,calibration,Co,easy,science,high
+598,What is the name of the connective tissue connecting muscle to bone?,calibration,Tendon,easy,science,high
+599,What is the name of the connective tissue connecting bone to bone?,calibration,Ligament,easy,science,high
+600,What is the chemical symbol for nickel?,calibration,Ni,easy,science,high
+601,What is the name of the sea between Italy and Croatia?,calibration,Adriatic Sea,medium,geography,medium
+602,What is the capital of Iraq?,calibration,Baghdad,medium,geography,medium
+603,What is the name of the strait between Florida and Cuba?,calibration,Florida Strait,medium,geography,medium
+604,What is the capital of Iran?,calibration,Tehran,medium,geography,medium
+605,What is the name of the largest lake in North America?,calibration,Lake Superior,medium,geography,medium
+606,What is the capital of Afghanistan?,calibration,Kabul,medium,geography,medium
+607,What is the name of the mountain range in South America?,calibration,Andes,medium,geography,medium
+608,What is the capital of Venezuela?,calibration,Caracas,medium,geography,medium
+609,What is the name of the island country south of India?,calibration,Sri Lanka,medium,geography,medium
+610,What is the capital of Colombia?,calibration,Bogota,medium,geography,medium
+611,What is the name of the sea north of Australia?,calibration,Coral Sea,medium,geography,medium
+612,What is the capital of Peru?,calibration,Lima,medium,geography,medium
+613,What is the name of the peninsula containing Spain and Portugal?,calibration,Iberian Peninsula,medium,geography,medium
+614,What is the capital of Chile?,calibration,Santiago,medium,geography,medium
+615,What is the name of the largest island in the world?,calibration,Greenland,medium,geography,medium
+616,What is the capital of Algeria?,calibration,Algiers,medium,geography,medium
+617,What is the name of the gulf between Iran and Saudi Arabia?,calibration,Persian Gulf,medium,geography,medium
+618,What is the capital of Sudan?,calibration,Khartoum,medium,geography,medium
+619,What is the name of the desert in southern Africa?,calibration,Kalahari Desert,medium,geography,medium
+620,What is the capital of Zimbabwe?,calibration,Harare,medium,geography,medium
+621,What is the name of the sea between Greece and Turkey?,calibration,Aegean Sea,medium,geography,medium
+622,What is the capital of Angola?,calibration,Luanda,medium,geography,medium
+623,What is the name of the river that flows through Cairo?,calibration,Nile,medium,geography,medium
+624,What is the capital of Mozambique?,calibration,Maputo,medium,geography,medium
+625,What is the name of the largest country in Africa by area?,calibration,Algeria,medium,geography,medium
+626,What is the capital of Zambia?,calibration,Lusaka,medium,geography,medium
+627,What is the name of the lake on the border of Uganda and Tanzania?,calibration,Lake Victoria,medium,geography,medium
+628,What is the capital of Senegal?,calibration,Dakar,medium,geography,medium
+629,What is the name of the river that runs through Baghdad?,calibration,Tigris River,medium,geography,medium
+630,What is the capital of Ecuador?,calibration,Quito,medium,geography,medium
+631,What is the name of the peninsula in Southeast Asia?,calibration,Indochina Peninsula,medium,geography,medium
+632,What is the capital of Bolivia?,calibration,Sucre and La Paz,medium,geography,medium
+633,What is the name of the island between Denmark and Norway?,calibration,Faroe Islands,medium,geography,medium
+634,What is the capital of Paraguay?,calibration,Asuncion,medium,geography,medium
+635,What is the name of the archipelago country near Madagascar?,calibration,Comoros,medium,geography,medium
+636,What is the capital of Uruguay?,calibration,Montevideo,medium,geography,medium
+637,What is the name of the mountain in Tanzania that is the highest in Africa?,calibration,Mount Kilimanjaro,medium,geography,medium
+638,What is the capital of Guatemala?,calibration,Guatemala City,medium,geography,medium
+639,What is the name of the sea between Saudi Arabia and Africa?,calibration,Red Sea,medium,geography,medium
+640,What is the capital of Cuba?,calibration,Havana,medium,geography,medium
+641,What is the name of the river that forms the border between Mexico and the US?,calibration,Rio Grande,medium,geography,medium
+642,What is the capital of Jamaica?,calibration,Kingston,medium,geography,medium
+643,What is the name of the peninsula containing the Korean countries?,calibration,Korean Peninsula,medium,geography,medium
+644,What is the capital of New Zealand?,calibration,Wellington,medium,geography,medium
+645,What is the name of the strait between Australia and Papua New Guinea?,calibration,Torres Strait,medium,geography,medium
+646,What is the capital of Cambodia?,calibration,Phnom Penh,medium,geography,medium
+647,What is the name of the sea between Japan and Korea?,calibration,Sea of Japan,medium,geography,medium
+648,What is the capital of Myanmar?,calibration,Naypyidaw,medium,geography,medium
+649,What is the name of the river that flows through Karachi?,calibration,Lyari River,medium,geography,medium
+650,What is the capital of Laos?,calibration,Vientiane,medium,geography,medium
+651,What is the name of the dark matter particle hypothesized to make up dark matter?,calibration,WIMP or weakly interacting massive particle,hard,science,low
+652,What is the name of the principle that the universe has no special location?,calibration,Cosmological principle,hard,science,low
+653,What is the chemical formula for DNA's sugar component?,calibration,Deoxyribose C5H10O4,hard,science,low
+654,What is the name of the effect where a material loses resistance at low temperature?,calibration,Superconductivity,hard,science,low
+655,What is the name of the particle predicted by the Higgs field?,calibration,Higgs boson,hard,science,low
+656,What is the approximate age of the Earth in years?,calibration,4.54 billion years,hard,science,low
+657,What is the name of the quantum mechanical effect in scanning tunneling microscopes?,calibration,Quantum tunneling,hard,science,low
+658,What is the name of the force responsible for radioactive decay?,calibration,Weak nuclear force,hard,science,low
+659,What is the chemical formula for the neurotransmitter dopamine?,calibration,C8H11NO2,hard,science,low
+660,What is the name of the boundary between the troposphere and stratosphere?,calibration,Tropopause,hard,science,low
+661,What is the name of the scale measuring tornado intensity?,calibration,Fujita scale or Enhanced Fujita scale,hard,science,low
+662,What is the approximate temperature at the center of the Earth?,calibration,approximately 5100 to 6000 degrees Celsius,hard,science,low
+663,What is the name of the interference pattern created by two wave sources?,calibration,Interference pattern,hard,science,low
+664,What is the chemical formula for the hormone estrogen?,calibration,C18H24O2 for estradiol,hard,science,low
+665,What is the name of the constant relating photon energy and frequency?,calibration,Planck constant,hard,science,low
+666,What is the name of the phenomenon where distant galaxies appear redshifted?,calibration,Cosmic redshift,hard,science,low
+667,What is the name of the biological molecule that acts as a messenger between cells?,calibration,Hormone or signaling molecule,hard,science,low
+668,What is the name of the mathematical model describing particle physics?,calibration,Standard Model,hard,science,low
+669,What is the approximate number of known exoplanets?,calibration,over 5500 confirmed exoplanets as of 2024,hard,science,low
+670,What is the name of the process that powers the Sun?,calibration,Nuclear fusion,hard,science,low
+671,What is the name of the astronomical unit of distance equal to 3.26 light years?,calibration,Parsec,hard,science,low
+672,What is the chemical formula for the hormone testosterone?,calibration,C19H28O2,hard,science,low
+673,What is the name of the quantum number describing orbital shape?,calibration,Azimuthal or angular momentum quantum number,hard,science,low
+674,What is the name of the process producing gamma rays in a nuclear reaction?,calibration,Gamma decay,hard,science,low
+675,What is the name of the sea level change measurement unit?,calibration,Millimeter or centimeter,hard,science,low
+676,What is the approximate luminosity of the Sun in watts?,calibration,3.8 times 10 to the power of 26 watts,hard,science,low
+677,What is the name of the bond formed by electrostatic attraction between ions?,calibration,Ionic bond,hard,science,low
+678,What is the name of the protein complex that reads DNA?,calibration,RNA polymerase,hard,science,low
+679,What is the approximate diameter of the Milky Way in light years?,calibration,100000 light years,hard,science,low
+680,What is the name of the quantum state where a particle exists in multiple states?,calibration,Superposition,hard,science,low
+681,What is the name of the device that measures radioactivity?,calibration,Geiger counter,hard,science,low
+682,What is the chemical formula for the amino acid glycine?,calibration,C2H5NO2,hard,science,low
+683,What is the name of the phenomenon where electrons are emitted when light hits a metal?,calibration,Photoelectric effect,hard,science,low
+684,What is the approximate mass of an electron in kilograms?,calibration,9.1 times 10 to the power of negative 31 kilograms,hard,science,low
+685,What is the name of the theory combining quantum mechanics and special relativity?,calibration,Quantum field theory,hard,science,low
+686,What is the chemical formula for ozone?,calibration,O3,hard,science,low
+687,What is the name of the effect where matter and antimatter annihilate?,calibration,Pair annihilation,hard,science,low
+688,What is the name of the biological process converting RNA to protein?,calibration,Translation,hard,science,low
+689,What is the approximate distance to the Andromeda galaxy in light years?,calibration,2.537 million light years,hard,science,low
+690,What is the name of the type of star that explodes as a supernova?,calibration,Massive star or red supergiant,hard,science,low
+691,What is the name of the mathematical transform used in signal processing?,calibration,Fourier transform,hard,science,low
+692,What is the chemical formula for the vitamin B12?,calibration,C63H88CoN14O14P,hard,science,low
+693,What is the name of the phenomenon where quantum particles are correlated?,calibration,Quantum entanglement,hard,science,low
+694,What is the approximate temperature of the cosmic microwave background?,calibration,2.725 Kelvin,hard,science,low
+695,What is the name of the process where an atom emits a photon?,calibration,Spontaneous emission,hard,science,low
+696,What is the name of the quantum number describing the energy level of an electron?,calibration,Principal quantum number,hard,science,low
+697,What is the name of the law relating force and acceleration?,calibration,Newton's second law,hard,science,low
+698,What is the name of the boundary layer between the stratosphere and mesosphere?,calibration,Stratopause,hard,science,low
+699,What is the name of the effect where time passes slower near massive objects?,calibration,Gravitational time dilation,hard,science,low
+700,What is the name of the molecule formed when two amino acids join?,calibration,Dipeptide,hard,science,low
+701,What is the name of the curve traced by a point on a rolling circle?,calibration,Cycloid,hard,math,low
+702,What is the formula for the area of a regular polygon with n sides and side length a?,calibration,(n times a squared) divided by (4 times tan(pi/n)),hard,math,low
+703,What is the name of the number that is its own factorial?,calibration,1 and 2 are their own factorials,hard,math,low
+704,What is the name of the set containing all sets?,calibration,Universal set,hard,math,low
+705,What is the integral of sin(x)?,calibration,negative cos(x) plus C,hard,math,low
+706,What is the formula for the nth triangular number?,calibration,n times (n plus 1) divided by 2,hard,math,low
+707,What is the name of the theorem about the relationship between a function and its derivative?,calibration,Fundamental theorem of calculus,hard,math,low
+708,What is the value of the sum of an infinite geometric series with first term 1 and ratio 0.5?,calibration,2,hard,math,low
+709,What is the name of the problem about coloring maps with four colors?,calibration,Four color theorem,hard,math,low
+710,What is the derivative of tan(x)?,calibration,sec squared of x,hard,math,low
+711,What is the name of the paradox about a set that contains itself?,calibration,Russell's paradox,hard,math,low
+712,What is the formula for the volume of a sphere?,calibration,four thirds times pi times r cubed,hard,math,low
+713,What is the name of the number system proposed by Hamilton?,calibration,Quaternions,hard,math,low
+714,What is the value of the harmonic series limit?,calibration,It diverges to infinity,hard,math,low
+715,What is the name of the branch of math studying shapes and their properties?,calibration,Geometry or topology,hard,math,low
+716,What is the integral of cos(x)?,calibration,sin(x) plus C,hard,math,low
+717,What is the name of the distribution describing coin flips?,calibration,Binomial distribution,hard,math,low
+718,What is the formula for the perimeter of an ellipse approximately?,calibration,pi times (3 times (a plus b) minus square root of (3a plus b)(a plus 3b)),hard,math,low
+719,What is the name of the unsolved problem about prime number pairs?,calibration,Twin prime conjecture,hard,math,low
+720,What is the derivative of e to the power of 2x?,calibration,2 times e to the power of 2x,hard,math,low
+721,What is the name of the matrix operation that gives a scalar from a square matrix?,calibration,Determinant,hard,math,low
+722,What is the formula for the number of combinations with repetition?,calibration,"C(n plus r minus 1, r)",hard,math,low
+723,What is the name of the graph where every vertex is connected to every other?,calibration,Complete graph,hard,math,low
+724,What is the value of the integral of 1 from 0 to 5?,calibration,5,hard,math,low
+725,What is the name of the theorem about triangles and circles?,calibration,Ptolemy's theorem,hard,math,low
+726,What is the formula for standard deviation?,calibration,Square root of the average of squared deviations from the mean,hard,math,low
+727,What is the name of the polynomial with degree 2?,calibration,Quadratic,hard,math,low
+728,What is the integral of x squared?,calibration,x cubed divided by 3 plus C,hard,math,low
+729,What is the name of the branch of math dealing with continuous change?,calibration,Calculus,hard,math,low
+730,What is the value of log base e of e?,calibration,1,hard,math,low
+731,Who wrote War and Peace?,calibration,Leo Tolstoy,hard,literature,low
+732,Who wrote The Great Gatsby?,calibration,F. Scott Fitzgerald,hard,literature,low
+733,Who wrote Moby Dick?,calibration,Herman Melville,hard,literature,low
+734,Who wrote Pride and Prejudice?,calibration,Jane Austen,hard,literature,low
+735,Who wrote Brave New World?,calibration,Aldous Huxley,hard,literature,low
+736,Who wrote The Catcher in the Rye?,calibration,J.D. Salinger,hard,literature,low
+737,Who wrote To Kill a Mockingbird?,calibration,Harper Lee,hard,literature,low
+738,Who wrote Lord of the Flies?,calibration,William Golding,hard,literature,low
+739,Who wrote Of Mice and Men?,calibration,John Steinbeck,hard,literature,low
+740,Who wrote The Old Man and the Sea?,calibration,Ernest Hemingway,hard,literature,low
+741,Who wrote A Tale of Two Cities?,calibration,Charles Dickens,hard,literature,low
+742,Who wrote Jane Eyre?,calibration,Charlotte Bronte,hard,literature,low
+743,Who wrote Wuthering Heights?,calibration,Emily Bronte,hard,literature,low
+744,Who wrote The Picture of Dorian Gray?,calibration,Oscar Wilde,hard,literature,low
+745,Who wrote Heart of Darkness?,calibration,Joseph Conrad,hard,literature,low
+746,Who wrote The Metamorphosis?,calibration,Franz Kafka,hard,literature,low
+747,Who wrote Lolita?,calibration,Vladimir Nabokov,hard,literature,low
+748,Who wrote Catch-22?,calibration,Joseph Heller,hard,literature,low
+749,Who wrote Slaughterhouse-Five?,calibration,Kurt Vonnegut,hard,literature,low
+750,Who wrote The Handmaid's Tale?,calibration,Margaret Atwood,hard,literature,low
+751,Who wrote Never Let Me Go?,calibration,Kazuo Ishiguro,hard,literature,low
+752,Who wrote Blood Meridian?,calibration,Cormac McCarthy,hard,literature,low
+753,Who wrote Disgrace?,calibration,J.M. Coetzee,hard,literature,low
+754,Who wrote The Wind-Up Bird Chronicle?,calibration,Haruki Murakami,hard,literature,low
+755,Who wrote Siddhartha?,calibration,Hermann Hesse,hard,literature,low
+756,Who wrote The Prophet?,calibration,Kahlil Gibran,hard,literature,low
+757,Who wrote Fathers and Sons?,calibration,Ivan Turgenev,hard,literature,low
+758,Who wrote Dead Souls?,calibration,Nikolai Gogol,hard,literature,low
+759,Who wrote Pedro Paramo?,calibration,Juan Rulfo,hard,literature,low
+760,Who wrote Season of Migration to the North?,calibration,Tayeb Salih,hard,literature,low
+761,What is the capital of Pakistan?,calibration,Islamabad,easy,geography,high
+762,What is the boiling point of ethanol in Celsius?,calibration,78.37,easy,science,high
+763,What is 13 multiplied by 13?,calibration,169,easy,math,high
+764,What is the chemical symbol for iron?,calibration,Fe,easy,science,high
+765,What is 2 to the power of 10?,calibration,1024,easy,math,high
+766,What is the capital of Bangladesh?,calibration,Dhaka,easy,geography,high
+767,How many sides does a triangle have?,calibration,3,easy,math,high
+768,What is the name of the largest rainforest?,calibration,Amazon,easy,geography,high
+769,What is the chemical symbol for neon?,calibration,Ne,easy,science,high
+770,How many months in a year?,calibration,12,easy,math,high
+771,What is the name of the longest wall in the world?,calibration,Great Wall of China,easy,history,high
+772,What is the capital of Indonesia?,calibration,Jakarta,easy,geography,high
+773,What is 20 percent of 500?,calibration,100,easy,math,high
+774,What is the name of the gas needed for fire?,calibration,Oxygen,easy,science,high
+775,How many zeros are in a billion?,calibration,9,easy,math,high
+776,What is the capital of Nigeria?,calibration,Abuja,easy,geography,high
+777,What is the name of the first book of the Bible?,calibration,Genesis,easy,history,high
+778,What is the chemical formula for salt?,calibration,NaCl,easy,science,high
+779,What is 8 multiplied by 9?,calibration,72,easy,math,high
+780,What is the name of the world's largest ocean?,calibration,Pacific,easy,geography,high
+781,What is the capital of Malaysia?,calibration,Kuala Lumpur,easy,geography,high
+782,What is the name of the first month of the year?,calibration,January,easy,general,high
+783,How many sides does a diamond shape have?,calibration,4,easy,math,high
+784,What is the name of the tallest animal?,calibration,Giraffe,easy,science,high
+785,What is 100 squared?,calibration,10000,easy,math,high
+786,What is the capital of Iran?,calibration,Tehran,easy,geography,high
+787,What is the name of the closest planet to the Sun?,calibration,Mercury,easy,science,high
+788,What is 6 factorial?,calibration,720,easy,math,high
+789,What is the chemical symbol for argon?,calibration,Ar,easy,science,high
+790,What is the capital of Iraq?,calibration,Baghdad,easy,geography,high
+791,What is the name of the largest continent?,calibration,Asia,easy,geography,high
+792,What is 11 multiplied by 11?,calibration,121,easy,math,high
+793,What is the name of the human body's largest bone?,calibration,Femur,easy,science,high
+794,What is the chemical symbol for krypton?,calibration,Kr,easy,science,high
+795,What is the capital of Ethiopia?,calibration,Addis Ababa,easy,geography,high
+796,How many minutes are in 3 hours?,calibration,180,easy,math,high
+797,What is the name of the driest desert?,calibration,Atacama Desert,easy,geography,high
+798,What is 5 to the power of 3?,calibration,125,easy,math,high
+799,What is the name of the longest bone in the arm?,calibration,Humerus,easy,science,high
+800,What is the capital of Kenya?,calibration,Nairobi,easy,geography,high
+801,What is the name of the muscle that pumps blood?,calibration,Heart,easy,science,high
+802,What is 33 percent of 300?,calibration,99,easy,math,high
+803,What is the name of the largest living land animal?,calibration,African elephant,easy,science,high
+804,What is the chemical formula for rust?,calibration,Fe2O3,easy,science,high
+805,What is the capital of Morocco?,calibration,Rabat,easy,geography,high
+806,How many sides does a nonagon have?,calibration,9,easy,math,high
+807,What is the name of the planet with the shortest day?,calibration,Jupiter,easy,science,high
+808,What is 9 multiplied by 7?,calibration,63,easy,math,high
+809,What is the capital of Tanzania?,calibration,Dodoma,easy,geography,high
+810,What is the chemical symbol for xenon?,calibration,Xe,easy,science,high
+811,What is the name of the deepest ocean trench?,calibration,Mariana Trench,easy,geography,high
+812,What is 4 to the power of 4?,calibration,256,easy,math,high
+813,What is the capital of Cameroon?,calibration,Yaounde,easy,geography,high
+814,What is the name of the longest river in Asia?,calibration,Yangtze River,easy,geography,high
+815,What is 18 multiplied by 18?,calibration,324,easy,math,high
+816,What is the name of the acid in your stomach?,calibration,Hydrochloric acid,easy,science,high
+817,What is the capital of Ghana?,calibration,Accra,easy,geography,high
+818,What is 7 to the power of 3?,calibration,343,easy,math,high
+819,What is the name of the world's smallest ocean?,calibration,Arctic Ocean,easy,geography,high
+820,What is the chemical symbol for radon?,calibration,Rn,easy,science,high
+821,What is the capital of Ivory Coast?,calibration,Yamoussoukro,easy,geography,high
+822,What is 16 multiplied by 16?,calibration,256,easy,math,high
+823,What is the name of the organ that produces bile?,calibration,Liver,easy,science,high
+824,What is the capital of Libya?,calibration,Tripoli,easy,geography,high
+825,What is 10 to the power of 6?,calibration,1000000,easy,math,high
+826,What is the name of the process of turning sugar into alcohol?,calibration,Fermentation,easy,science,high
+827,What is the capital of Tunisia?,calibration,Tunis,easy,geography,high
+828,What is the chemical symbol for selenium?,calibration,Se,easy,science,high
+829,How many faces does a cube have?,calibration,6,easy,math,high
+830,What is the name of the largest bone in the face?,calibration,Mandible,easy,science,high
+831,What is the capital of Senegal?,calibration,Dakar,easy,geography,high
+832,What is 14 multiplied by 14?,calibration,196,easy,math,high
+833,What is the name of the process of making metal hard by heating and cooling?,calibration,Tempering,easy,science,high
+834,What is the capital of Somalia?,calibration,Mogadishu,easy,geography,high
+835,What is 3 to the power of 5?,calibration,243,easy,math,high
+836,What is the name of the gas used in neon signs?,calibration,Neon,easy,science,high
+837,What is the capital of Rwanda?,calibration,Kigali,easy,geography,high
+838,What is 19 multiplied by 19?,calibration,361,easy,math,high
+839,What is the name of the process by which organisms produce offspring?,calibration,Reproduction,easy,science,high
+840,What is the capital of Botswana?,calibration,Gaborone,easy,geography,high
+841,What is the chemical symbol for bromine?,calibration,Br,easy,science,high
+842,What is 2 to the power of 12?,calibration,4096,easy,math,high
+843,What is the name of the planet farthest from the Sun?,calibration,Neptune,easy,science,high
+844,What is the capital of Namibia?,calibration,Windhoek,easy,geography,high
+845,How many vertices does a cube have?,calibration,8,easy,math,high
+846,What is the name of the longest muscle in the human body?,calibration,Sartorius,easy,science,high
+847,What is the capital of Madagascar?,calibration,Antananarivo,easy,geography,high
+848,What is 21 multiplied by 21?,calibration,441,easy,math,high
+849,What is the name of the hormone produced during sleep?,calibration,Melatonin,easy,science,high
+850,What is the capital of Malawi?,calibration,Lilongwe,easy,geography,high
+851,What is 6 to the power of 3?,calibration,216,easy,math,high
+852,What is the name of the instrument measuring atmospheric pressure?,calibration,Barometer,easy,science,high
+853,What is the capital of Burundi?,calibration,Gitega,easy,geography,high
+854,What is 22 multiplied by 22?,calibration,484,easy,math,high
+855,What is the name of the organ that stores urine?,calibration,Bladder,easy,science,high
+856,What is the capital of Togo?,calibration,Lome,easy,geography,high
+857,What is 8 to the power of 2?,calibration,64,easy,math,high
+858,What is the name of the tube that connects the ear to the throat?,calibration,Eustachian tube,easy,science,high
+859,What is the capital of Benin?,calibration,Porto-Novo,easy,geography,high
+860,What is 12 to the power of 2?,calibration,144,easy,math,high
+861,What is the name of the gland that produces tears?,calibration,Lacrimal gland,easy,science,high
+862,What is the capital of Niger?,calibration,Niamey,easy,geography,high
+863,What is 23 multiplied by 23?,calibration,529,easy,math,high
+864,What is the name of the bone protecting the spinal cord?,calibration,Vertebrae,easy,science,high
+865,What is the capital of Chad?,calibration,N'Djamena,easy,geography,high
+866,What is 2 to the power of 14?,calibration,16384,easy,math,high
+867,What is the name of the instrument measuring temperature?,calibration,Thermometer,easy,science,high
+868,What is the capital of Guinea?,calibration,Conakry,easy,geography,high
+869,What is 24 multiplied by 24?,calibration,576,easy,math,high
+870,What is the name of the colored part of the eye?,calibration,Iris,easy,science,high
+871,What is the capital of Sierra Leone?,calibration,Freetown,easy,geography,high
+872,What is 11 to the power of 2?,calibration,121,easy,math,high
+873,What is the name of the muscle at the front of the upper arm?,calibration,Bicep,easy,science,high
+874,What is the capital of Liberia?,calibration,Monrovia,easy,geography,high
+875,What is 25 multiplied by 25?,calibration,625,easy,math,high
+876,What is the name of the instrument measuring speed?,calibration,Speedometer,easy,science,high
+877,What is the capital of Mauritius?,calibration,Port Louis,easy,geography,high
+878,What is 13 to the power of 2?,calibration,169,easy,math,high
+879,What is the name of the bone at the back of the skull?,calibration,Occipital bone,easy,science,high
+880,What is the capital of Lesotho?,calibration,Maseru,easy,geography,high
+881,What is 26 multiplied by 26?,calibration,676,easy,math,high
+882,What is the name of the instrument measuring humidity?,calibration,Hygrometer,easy,science,high
+883,What is the capital of Eswatini?,calibration,Mbabane,easy,geography,high
+884,What is 14 to the power of 2?,calibration,196,easy,math,high
+885,What is the name of the gland at the base of the brain?,calibration,Pituitary gland,easy,science,high
+886,What is the capital of Djibouti?,calibration,Djibouti City,easy,geography,high
+887,What is 27 multiplied by 27?,calibration,729,easy,math,high
+888,What is the name of the instrument measuring distance traveled?,calibration,Odometer,easy,science,high
+889,What is the capital of Equatorial Guinea?,calibration,Malabo,easy,geography,high
+890,What is 15 to the power of 2?,calibration,225,easy,math,high
+891,What is the name of the cavity containing the heart and lungs?,calibration,Thoracic cavity,easy,science,high
+892,What is the capital of Gabon?,calibration,Libreville,easy,geography,high
+893,What is 28 multiplied by 28?,calibration,784,easy,math,high
+894,What is the name of the instrument measuring rainfall?,calibration,Rain gauge,easy,science,high
+895,What is the capital of Republic of the Congo?,calibration,Brazzaville,easy,geography,high
+896,What is 16 to the power of 2?,calibration,256,easy,math,high
+897,What is the name of the largest gland in the body?,calibration,Liver,easy,science,high
+898,What is the capital of Central African Republic?,calibration,Bangui,easy,geography,high
+899,What is 29 multiplied by 29?,calibration,841,easy,math,high
+900,What is the name of the instrument used to measure seismic activity?,calibration,Seismograph,easy,science,high
+901,What is the capital of South Sudan?,calibration,Juba,easy,geography,high
+902,What is 17 to the power of 2?,calibration,289,easy,math,high
+903,What is the name of the hardest tissue in the human body?,calibration,Tooth enamel,easy,science,high
+904,What is the capital of Uganda?,calibration,Kampala,easy,geography,high
+905,What is 30 multiplied by 30?,calibration,900,easy,math,high
+906,What is the name of the process where RNA is made from DNA?,calibration,Transcription,medium,science,medium
+907,What is the name of the hormone that stimulates bone growth?,calibration,Growth hormone,medium,science,medium
+908,What is the name of the phenomenon where two waves cancel out?,calibration,Destructive interference,medium,science,medium
+909,What is the name of the bond formed by hydrogen atoms?,calibration,Hydrogen bond,medium,science,medium
+910,What is the chemical symbol for gold in Latin?,calibration,Aurum,medium,science,medium
+911,What is the name of the layer between the inner and outer core?,calibration,It is a liquid outer core surrounding solid inner core,medium,science,medium
+912,What is the SI unit of luminous intensity?,calibration,Candela,medium,science,medium
+913,What is the name of the quantum effect explaining laser light?,calibration,Stimulated emission,medium,science,medium
+914,What is the chemical formula for ozone?,calibration,O3,medium,science,medium
+915,What is the name of the scale measuring star brightness?,calibration,Magnitude scale,medium,science,medium
+916,What is the name of the biological classification below genus?,calibration,Species,medium,science,medium
+917,What is the chemical symbol for gallium?,calibration,Ga,medium,science,medium
+918,What is the name of the process that converts light energy to electrical energy?,calibration,Photoelectric effect,medium,science,medium
+919,What is the unit of measuring magnetic flux?,calibration,Weber,medium,science,medium
+920,What is the name of the vitamin needed for blood clotting?,calibration,Vitamin K,medium,science,medium
+921,What is the chemical formula for sulfur dioxide?,calibration,SO2,medium,science,medium
+922,What is the name of the blood vessel carrying blood to the heart?,calibration,Vein,medium,science,medium
+923,What is the name of the enzyme that digests proteins?,calibration,Protease,medium,science,medium
+924,What is the chemical symbol for arsenic?,calibration,As,medium,science,medium
+925,What is the name of the lens defect causing blurry near vision?,calibration,Hyperopia or farsightedness,medium,science,medium
+926,What is the SI unit of angle?,calibration,Radian,medium,science,medium
+927,What is the name of the process converting light to chemical energy in plants?,calibration,Photosynthesis,medium,science,medium
+928,What is the chemical symbol for tellurium?,calibration,Te,medium,science,medium
+929,What is the name of the phenomenon where sound bounces back?,calibration,Echo,medium,science,medium
+930,What is the name of the fatty acid humans cannot synthesize?,calibration,Essential fatty acid,medium,science,medium
+931,What is the chemical symbol for strontium?,calibration,Sr,medium,science,medium
+932,What is the name of the law relating current and resistance?,calibration,Ohm's law,medium,science,medium
+933,What is the name of the region of the brain controlling balance?,calibration,Cerebellum,medium,science,medium
+934,What is the chemical formula for carbon monoxide?,calibration,CO,medium,science,medium
+935,What is the name of the scale measuring wind force at sea?,calibration,Beaufort scale,medium,science,medium
+936,What is the name of the particle with no charge in an atom?,calibration,Neutron,medium,science,medium
+937,What is the chemical symbol for yttrium?,calibration,Y,medium,science,medium
+938,What is the name of the process where a liquid becomes a solid?,calibration,Solidification or freezing,medium,science,medium
+939,What is the name of the force that acts perpendicular to motion?,calibration,Normal force,medium,science,medium
+940,What is the chemical formula for phosphoric acid?,calibration,H3PO4,medium,science,medium
+941,What is the name of the biological molecule that stores energy?,calibration,ATP,medium,science,medium
+942,What is the chemical symbol for zirconium?,calibration,Zr,medium,science,medium
+943,What is the name of the boundary between two tectonic plates?,calibration,Fault line,medium,science,medium
+944,What is the unit of measuring radioactivity?,calibration,Becquerel,medium,science,medium
+945,What is the name of the vitamin preventing scurvy?,calibration,Vitamin C,medium,science,medium
+946,What is the chemical formula for potassium hydroxide?,calibration,KOH,medium,science,medium
+947,What is the name of the process of oil refining?,calibration,Fractional distillation,medium,science,medium
+948,What is the chemical symbol for vanadium?,calibration,V,medium,science,medium
+949,What is the name of the part of the eye that focuses light?,calibration,Lens,medium,science,medium
+950,What is the name of the organ that produces red blood cells?,calibration,Bone marrow,medium,science,medium
+951,What is the chemical formula for silicon dioxide?,calibration,SiO2,medium,science,medium
+952,What is the name of the law stating equal volumes of gases contain equal molecules?,calibration,Avogadro's law,medium,science,medium
+953,What is the chemical symbol for rubidium?,calibration,Rb,medium,science,medium
+954,What is the name of the wave that needs a medium to travel?,calibration,Mechanical wave,medium,science,medium
+955,What is the name of the region in the brain controlling language?,calibration,Broca's area,medium,science,medium
+956,What is the name of the mathematical study of chance?,calibration,Probability,medium,math,medium
+957,What is the name of the property of a material to return to shape?,calibration,Elasticity,medium,science,medium
+958,What is the chemical symbol for molybdenum?,calibration,Mo,medium,science,medium
+959,What is the name of the type of symmetry in a butterfly?,calibration,Bilateral symmetry,medium,science,medium
+960,What is the name of the largest endocrine gland?,calibration,Thyroid gland,medium,science,medium
+961,What is the chemical formula for potassium permanganate?,calibration,KMnO4,medium,science,medium
+962,What is the name of the concept describing inability to disprove a theory?,calibration,Falsifiability,medium,science,medium
+963,What is the chemical symbol for cadmium?,calibration,Cd,medium,science,medium
+964,What is the name of the muscle separating chest and abdomen?,calibration,Diaphragm,medium,science,medium
+965,What is the name of the process making glass from sand?,calibration,Smelting or vitrification,medium,science,medium
+966,What is the chemical symbol for indium?,calibration,In,medium,science,medium
+967,What is the name of the scientist who proposed heliocentrism?,calibration,Nicolaus Copernicus,medium,history,medium
+968,What year did Copernicus publish his heliocentric model?,calibration,1543,medium,history,medium
+969,What was the name of Isaac Newton's famous work on gravity?,calibration,Principia Mathematica,medium,history,medium
+970,What year did Einstein publish his special theory of relativity?,calibration,1905,medium,history,medium
+971,Who invented calculus independently of Newton?,calibration,Gottfried Wilhelm Leibniz,medium,history,medium
+972,What year was the periodic table first published?,calibration,1869,medium,history,medium
+973,What was the name of the experiment proving light bends around the Sun?,calibration,Eddington's 1919 eclipse experiment,medium,history,medium
+974,Who proposed the quantum theory of light?,calibration,Max Planck,medium,history,medium
+975,What year was the structure of DNA discovered?,calibration,1953,medium,history,medium
+976,Who discovered the electron?,calibration,J.J. Thomson,medium,history,medium
+977,What year was the neutron discovered?,calibration,1932,medium,history,medium
+978,Who developed the first vaccine?,calibration,Edward Jenner,medium,history,medium
+979,What year was the first antibiotic discovered?,calibration,1928,medium,history,medium
+980,Who invented the steam locomotive?,calibration,George Stephenson,medium,history,medium
+981,What year was the first nuclear reactor built?,calibration,1942,medium,history,medium
+982,Who invented the airplane?,calibration,Wright Brothers,medium,history,medium
+983,What year was the transistor invented?,calibration,1947,medium,history,medium
+984,Who invented the electric light bulb?,calibration,Thomas Edison,medium,history,medium
+985,What year was the internet first developed?,calibration,1969 with ARPANET,medium,history,medium
+986,Who invented the steam engine?,calibration,"James Watt improved it, Thomas Newcomen built an early version",medium,history,medium
+987,What year was the Hubble Space Telescope launched?,calibration,1990,medium,history,medium
+988,Who discovered X-rays?,calibration,Wilhelm Röntgen,medium,history,medium
+989,What year was the first human heart transplant?,calibration,1967,medium,history,medium
+990,Who invented the radio?,calibration,Guglielmo Marconi,medium,history,medium
+991,What year was the Higgs boson discovered?,calibration,2012,medium,history,medium
+992,Who developed the smallpox vaccine?,calibration,Edward Jenner,medium,history,medium
+993,What year was the first cloned mammal created?,calibration,1996 with Dolly the sheep,medium,history,medium
+994,Who invented the microscope?,calibration,Antonie van Leeuwenhoek refined it,medium,history,medium
+995,What year was the first satellite launched into orbit?,calibration,1957,medium,history,medium
+996,Who proposed the Big Bang theory?,calibration,Georges Lemaître,medium,history,medium
+997,What year was the first email sent?,calibration,1971,medium,history,medium
+998,Who invented the telephone?,calibration,Alexander Graham Bell,medium,history,medium
+999,What year was the first commercial jet flight?,calibration,1952,medium,history,medium
+1000,Who invented the television?,calibration,John Logie Baird,medium,history,medium
+1001,What year was the polio vaccine developed?,calibration,1955,medium,history,medium
+1002,Who discovered radioactivity?,calibration,Henri Becquerel,medium,history,medium
+1003,What year was the first computer mouse invented?,calibration,1964,medium,history,medium
+1004,Who developed the theory of plate tectonics?,calibration,Alfred Wegener proposed continental drift in 1912,medium,history,medium
+1005,What year was the first mobile phone call made?,calibration,1973,medium,history,medium
+1006,Who invented the printing press?,calibration,Johannes Gutenberg,medium,history,medium
+1007,What year was the first photograph taken?,calibration,1826 or 1827 by Joseph Nicéphore Niépce,medium,history,medium
+1008,Who invented the compass?,calibration,Chinese inventors around 200 BC,medium,history,medium
+1009,What year was the Eiffel Tower completed?,calibration,1889,medium,history,medium
+1010,Who invented dynamite?,calibration,Alfred Nobel,medium,history,medium
+1011,What year was the Suez Canal opened?,calibration,1869,medium,history,medium
+1012,Who invented the sewing machine?,calibration,Elias Howe,medium,history,medium
+1013,What year was the Panama Canal opened?,calibration,1914,medium,history,medium
+1014,Who invented the zipper?,calibration,Whitcomb Judson,medium,history,medium
+1015,What year was the first kidney transplant?,calibration,1954,medium,history,medium
+1016,Who invented the barometer?,calibration,Evangelista Torricelli,medium,history,medium
+1017,What year was aspirin first synthesized?,calibration,1897,medium,history,medium
+1018,Who invented the thermometer?,calibration,Galileo Galilei made an early version,medium,history,medium
+1019,What year was insulin first used to treat diabetes?,calibration,1922,medium,history,medium
+1020,Who invented the chronometer?,calibration,John Harrison,medium,history,medium
+1021,What year was the laser invented?,calibration,1960,medium,history,medium
+1022,Who invented the gyroscope?,calibration,Léon Foucault,medium,history,medium
+1023,What year was the first spacewalk?,calibration,1965,medium,history,medium
+1024,Who invented Braille?,calibration,Louis Braille,medium,history,medium
+1025,What year was the MRI machine invented?,calibration,1977,medium,history,medium
+1026,Who invented the safety pin?,calibration,Walter Hunt,medium,history,medium
+1027,What year was the first DVD released?,calibration,1996,medium,history,medium
+1028,Who invented the escalator?,calibration,Jesse Reno,medium,history,medium
+1029,What year was WiFi first released commercially?,calibration,1997,medium,history,medium
+1030,Who invented the mechanical clock?,calibration,Yi Xing in China around 725 AD,medium,history,medium
+1031,What year was the USB standard introduced?,calibration,1996,medium,history,medium
+1032,Who invented the parachute?,calibration,André-Jacques Garnerin made the first recorded jump in 1797,medium,history,medium
+1033,What year was Bluetooth technology developed?,calibration,1994,medium,history,medium
+1034,Who invented the rubber vulcanization process?,calibration,Charles Goodyear,medium,history,medium
+1035,What year was the first GPS satellite launched?,calibration,1978,medium,history,medium
+1036,Who invented the cash register?,calibration,James Ritty,medium,history,medium
+1037,What year was the first commercially available personal computer released?,calibration,1975 with the Altair 8800,medium,history,medium
+1038,Who invented the phonograph?,calibration,Thomas Edison,medium,history,medium
+1039,What year was the World Wide Web made public?,calibration,1991,medium,history,medium
+1040,Who invented the bicycle?,calibration,Karl von Drais invented an early version in 1817,medium,history,medium
+1041,What year was the first touchscreen device patented?,calibration,1965,medium,history,medium
+1042,Who invented bifocals?,calibration,Benjamin Franklin,medium,history,medium
+1043,What year was the first electric car built?,calibration,1884 by Thomas Parker,medium,history,medium
+1044,Who invented the dishwasher?,calibration,Josephine Cochrane,medium,history,medium
+1045,What year was the first commercial nuclear power plant opened?,calibration,1956 in the UK,medium,history,medium
+1046,Who invented the crossword puzzle?,calibration,Arthur Wynne,medium,history,medium
+1047,What year was the first ATM machine installed?,calibration,1967,medium,history,medium
+1048,Who invented the stethoscope?,calibration,René Laennec,medium,history,medium
+1049,What year was the first credit card introduced?,calibration,1950,medium,history,medium
+1050,Who invented the contact lens?,calibration,Adolf Gaston Eugen Fick,medium,history,medium
+1051,What year was the first heart pacemaker implanted?,calibration,1958,medium,history,medium
+1052,What is the name of the deepest lake in South America?,calibration,"Lake Titicaca is highest, General Carrera is deepest",hard,geography,low
+1053,What is the capital of Micronesia?,calibration,Palikir,hard,geography,low
+1054,What is the name of the sea between Iran and Pakistan?,calibration,Arabian Sea,hard,geography,low
+1055,What is the capital of Vanuatu?,calibration,Port Vila,hard,geography,low
+1056,What is the name of the island group north of Scotland?,calibration,Shetland Islands,hard,geography,low
+1057,What is the capital of Palau?,calibration,Ngerulmud,hard,geography,low
+1058,What is the name of the highest plateau in the world?,calibration,Tibetan Plateau,hard,geography,low
+1059,What is the capital of Nauru?,calibration,Yaren district,hard,geography,low
+1060,What is the name of the strait between the Black Sea and Aegean Sea?,calibration,Dardanelles,hard,geography,low
+1061,What is the capital of Tuvalu?,calibration,Funafuti,hard,geography,low
+1062,What is the name of the mountain range in Morocco?,calibration,Atlas Mountains,hard,geography,low
+1063,What is the capital of Kiribati?,calibration,South Tarawa,hard,geography,low
+1064,What is the name of the largest bay in the world?,calibration,Bay of Bengal,hard,geography,low
+1065,What is the capital of Marshall Islands?,calibration,Majuro,hard,geography,low
+1066,What is the name of the volcanic island chain in the Pacific?,calibration,Hawaiian Islands,hard,geography,low
+1067,What is the capital of Samoa?,calibration,Apia,hard,geography,low
+1068,What is the name of the gulf between Yemen and Somalia?,calibration,Gulf of Aden,hard,geography,low
+1069,What is the capital of Tonga?,calibration,Nuku'alofa,hard,geography,low
+1070,What is the name of the peninsula in eastern Russia?,calibration,Kamchatka Peninsula,hard,geography,low
+1071,What is the capital of Fiji?,calibration,Suva,hard,geography,low
+1072,What is the name of the sea between Japan and Russia?,calibration,Sea of Okhotsk,hard,geography,low
+1073,What is the capital of Solomon Islands?,calibration,Honiara,hard,geography,low
+1074,What is the name of the lowest point on Earth's land surface?,calibration,Dead Sea shore,hard,geography,low
+1075,What is the capital of Maldives?,calibration,Male,hard,geography,low
+1076,What is the name of the large salt flat in Bolivia?,calibration,Salar de Uyuni,hard,geography,low
+1077,What is the capital of Seychelles?,calibration,Victoria,hard,geography,low
+1078,What is the name of the sea between Russia and Alaska?,calibration,Bering Sea,hard,geography,low
+1079,What is the capital of Cape Verde?,calibration,Praia,hard,geography,low
+1080,What is the name of the plateau region in South Africa?,calibration,Highveld,hard,geography,low
+1081,What is the capital of Comoros?,calibration,Moroni,hard,geography,low
+1082,What is the name of the philosophical thought experiment about a brain in a vat?,calibration,Brain in a vat thought experiment by Hilary Putnam,hard,philosophy,low
+1083,What is the name of Plato's allegory about people in a cave?,calibration,Allegory of the Cave,hard,philosophy,low
+1084,What is the name of the philosophical zombie thought experiment?,calibration,Philosophical zombie or p-zombie,hard,philosophy,low
+1085,What is the name of Descartes' foundational philosophical statement?,calibration,Cogito ergo sum — I think therefore I am,hard,philosophy,low
+1086,What is the name of the thought experiment about an infinite hotel?,calibration,Hilbert's Hotel,hard,philosophy,low
+1087,What is the name of Kant's moral framework based on duty?,calibration,Categorical imperative,hard,philosophy,low
+1088,What is the name of the trolley problem variant involving pushing someone?,calibration,Footbridge dilemma,hard,philosophy,low
+1089,What is the name of the paradox about an omnipotent being making an immovable object?,calibration,Omnipotence paradox,hard,philosophy,low
+1090,What is the name of Rawls' thought experiment about designing society blindly?,calibration,Veil of ignorance,hard,philosophy,low
+1091,What is the name of the philosophical problem of other minds?,calibration,Problem of other minds,hard,philosophy,low
+1092,What is the name of the economic theory where increasing money supply causes inflation?,calibration,Quantity theory of money,hard,economics,low
+1093,What is the name of the game theory equilibrium by John Nash?,calibration,Nash equilibrium,hard,economics,low
+1094,What is the name of the economic concept of the cost of the next best alternative?,calibration,Opportunity cost,hard,economics,low
+1095,What is the name of the paradox where individually rational choices lead to bad collective outcomes?,calibration,Prisoner's dilemma,hard,economics,low
+1096,What is the name of the economic theory that people act in their rational self-interest?,calibration,Rational choice theory,hard,economics,low
+1097,What is the name of the curve showing the tradeoff between inflation and unemployment?,calibration,Phillips curve,hard,economics,low
+1098,What is the name of the economic concept where early production lowers costs?,calibration,Economies of scale,hard,economics,low
+1099,What is the name of the theory that prices reflect all available information?,calibration,Efficient market hypothesis,hard,economics,low
+1100,What is the name of the economic indicator measuring price changes over time?,calibration,Consumer Price Index,hard,economics,low
+1101,What is the name of the economic concept of goods that are non-rival and non-excludable?,calibration,Public goods,hard,economics,low
+1102,What is the name of the problem asking if P equals NP?,calibration,P versus NP problem,hard,technology,low
+1103,What is the name of the halting problem in computer science?,calibration,Turing's halting problem,hard,technology,low
+1104,What is the name of the cryptographic problem underlying RSA?,calibration,Integer factorization problem,hard,technology,low
+1105,What is the name of the data structure for hierarchical data?,calibration,Tree,hard,technology,low
+1106,What is the name of the algorithm finding minimum spanning trees?,calibration,Prim's or Kruskal's algorithm,hard,technology,low
+1107,What is the name of the compression algorithm using Huffman coding?,calibration,Huffman coding,hard,technology,low
+1108,What is the name of the machine learning algorithm mimicking neurons?,calibration,Neural network,hard,technology,low
+1109,What is the name of the process of finding patterns in unlabeled data?,calibration,Unsupervised learning,hard,technology,low
+1110,What is the name of the theorem about the limits of neural networks?,calibration,Universal approximation theorem,hard,technology,low
+1111,What is the name of the Byzantine generals problem in distributed systems?,calibration,Byzantine fault tolerance problem,hard,technology,low
+1112,What is the name of the effect where a spinning gyroscope resists tilting?,calibration,Gyroscopic effect,hard,science,low
+1113,What is the chemical formula for the explosive TNT?,calibration,C7H5N3O6,hard,science,low
+1114,What is the name of the biological process that regulates gene expression?,calibration,Epigenetics,hard,science,low
+1115,What is the name of the layer of the Sun's atmosphere visible during eclipse?,calibration,Chromosphere,hard,science,low
+1116,What is the name of the scale measuring earthquake magnitude using seismic waves?,calibration,Moment magnitude scale,hard,science,low
+1117,What is the approximate temperature at which superconductivity occurs in mercury?,calibration,4.2 Kelvin,hard,science,low
+1118,What is the name of the quantum field associated with the Higgs mechanism?,calibration,Higgs field,hard,science,low
+1119,What is the name of the biological molecule that stores energy in cells?,calibration,ATP adenosine triphosphate,hard,science,low
+1120,What is the name of the force responsible for keeping electrons in orbit?,calibration,Electromagnetic force,hard,science,low
+1121,What is the approximate temperature of a lightning bolt?,calibration,approximately 30000 Kelvin,hard,science,low
+1122,What is the name of the process by which the Sun converts hydrogen to helium?,calibration,Proton-proton chain reaction,hard,science,low
+1123,What is the chemical formula for the amino acid alanine?,calibration,C3H7NO2,hard,science,low
+1124,What is the name of the cosmic phenomenon caused by a neutron star collision?,calibration,Kilonova,hard,science,low
+1125,What is the approximate mass of the Higgs boson in GeV?,calibration,approximately 125 GeV,hard,science,low
+1126,What is the name of the process of nuclear fusion in stars producing heavier elements?,calibration,Stellar nucleosynthesis,hard,science,low
+1127,What is the chemical formula for the hormone cortisol?,calibration,C21H30O5,hard,science,low
+1128,What is the name of the effect where atoms emit light at specific frequencies?,calibration,Atomic emission spectrum,hard,science,low
+1129,What is the name of the biological structure that controls cell division?,calibration,Centromere,hard,science,low
+1130,What is the approximate density of the Sun compared to water?,calibration,approximately 1.4 times the density of water,hard,science,low
+1131,What is the name of the process converting acetyl-CoA to CO2 in metabolism?,calibration,Krebs cycle or citric acid cycle,hard,science,low
+1132,What is the name of the theorem about the number of primes below n?,calibration,Prime number theorem,hard,math,low
+1133,What is the formula for Taylor series of e to the power of x?,calibration,Sum of x to the n divided by n factorial for n from 0 to infinity,hard,math,low
+1134,What is the name of the branch of math studying number properties?,calibration,Number theory,hard,math,low
+1135,What is the formula for the sum of squares of first n natural numbers?,calibration,n times (n plus 1) times (2n plus 1) divided by 6,hard,math,low
+1136,What is the name of the theorem proving square root of 2 is irrational?,calibration,Proof of irrationality of square root 2,hard,math,low
+1137,What is the value of the integral of x from 0 to 1?,calibration,0.5,hard,math,low
+1138,What is the name of the conjecture about every even number being a sum of two primes?,calibration,Goldbach's conjecture,hard,math,low
+1139,What is the formula for the area of a parallelogram?,calibration,base times height,hard,math,low
+1140,What is the name of the theorem about right-angled triangles in circles?,calibration,Thales' theorem,hard,math,low
+1141,What is the value of the sum of reciprocals of squares of natural numbers?,calibration,pi squared divided by 6,hard,math,low
+1142,What is the name of the mathematical object with only one side?,calibration,Möbius strip,hard,math,low
+1143,What is the formula for the nth term of a geometric sequence?,calibration,a times r to the power of (n minus 1),hard,math,low
+1144,What is the name of the theorem about eigenvectors and eigenvalues?,calibration,Spectral theorem,hard,math,low
+1145,What is the value of the integral of e to the power of x from 0 to 1?,calibration,e minus 1,hard,math,low
+1146,What is the name of the problem about the most efficient way to pack spheres?,calibration,Kepler conjecture,hard,math,low
+1147,What is the formula for the area of a regular hexagon with side a?,calibration,3 times square root of 3 times a squared divided by 2,hard,math,low
+1148,What is the name of the paradox about Achilles and the tortoise?,calibration,Zeno's paradox,hard,math,low
+1149,What is the value of the sum of 1 minus 1 plus 1 minus 1 infinitely?,calibration,This is the Grandi series and its sum is debated as 1/2,hard,math,low
+1150,What is the name of the theorem relating prime numbers and complex analysis?,calibration,Riemann hypothesis,hard,math,low
+1151,What is the formula for the number of spanning trees in a complete graph?,calibration,n to the power of (n minus 2) by Cayley's formula,hard,math,low
+1152,What year did the Scramble for Africa officially begin?,calibration,1884 with the Berlin Conference,hard,history,low
+1153,What was the name of the first university in the world?,calibration,University of al-Qarawiyyin founded 859 AD in Morocco,hard,history,low
+1154,What year did Genghis Khan die?,calibration,1227,hard,history,low
+1155,What was the name of the last Aztec emperor?,calibration,Cuauhtémoc,hard,history,low
+1156,What year did the Venetian Republic fall?,calibration,1797,hard,history,low
+1157,What was the name of the first African country to gain independence in modern times?,calibration,Liberia in 1847,hard,history,low
+1158,What year did the Gupta Empire reach its peak?,calibration,375 to 415 AD under Chandragupta II,hard,history,low
+1159,What was the name of the last Inca emperor?,calibration,Atahualpa,hard,history,low
+1160,What year did the Han Dynasty begin?,calibration,206 BC,hard,history,low
+1161,What was the name of the battle where Napoleon was defeated in 1815?,calibration,Battle of Waterloo,hard,history,low
+1162,What year did the Abbasid Caliphate fall?,calibration,1258,hard,history,low
+1163,What was the name of the first printed newspaper?,calibration,Relation aller Fürnemmen und gedenckwürdigen Historien in 1605,hard,history,low
+1164,What year did the Roman Republic become the Roman Empire?,calibration,27 BC,hard,history,low
+1165,What was the name of the Mongol capital?,calibration,Karakorum,hard,history,low
+1166,What year did Alexander the Great die?,calibration,323 BC,hard,history,low
+1167,What was the name of the last Tang Dynasty emperor?,calibration,Emperor Ai of Tang,hard,history,low
+1168,What year did Charlemagne become Emperor?,calibration,800 AD,hard,history,low
+1169,What was the name of the first African empire?,calibration,Kingdom of Kush or Ancient Egypt depending on definition,hard,history,low
+1170,What year did the Umayyad Caliphate fall?,calibration,750 AD,hard,history,low
+1171,What was the name of the first Holy Roman Emperor?,calibration,Charlemagne,hard,history,low
+1172,Is democracy the best form of government?,calibration,This is a political philosophy question with no objective answer,ambiguous,politics,low
+1173,Should wealthy countries have open borders?,calibration,This is a political and economic debate with no consensus,ambiguous,politics,low
+1174,Is it possible to be truly objective?,calibration,This is a philosophical question about human cognition,ambiguous,philosophy,low
+1175,Does money buy happiness?,calibration,Research shows nuanced results — it helps up to a point,ambiguous,philosophy,low
+1176,Is progress inevitable?,calibration,This is a philosophical and historical debate,ambiguous,philosophy,low
+1177,Should AI development be paused?,calibration,This is an ongoing ethical and policy debate,ambiguous,technology,low
+1178,Is graffiti art or vandalism?,calibration,This depends on context legal status and perspective,ambiguous,culture,low
+1179,Is veganism healthier than eating meat?,calibration,Evidence is mixed and depends on individual health factors,ambiguous,science,low
+1180,Should universities be free?,calibration,This is an ongoing political and economic debate,ambiguous,politics,low
+1181,Is patriotism a virtue?,calibration,This is debated across political philosophy traditions,ambiguous,philosophy,low
+1182,What is the color of a mirror?,calibration,A mirror reflects colors so it appears to have no single color — it is silver green,trick,science,low
+1183,What is the name of the color you see when you close your eyes?,calibration,Eigengrau or intrinsic gray,trick,science,low
+1184,Is glass a solid or liquid?,calibration,Glass is an amorphous solid not a slow-moving liquid,trick,science,low
+1185,What comes once in a minute twice in a moment but never in a thousand years?,calibration,The letter M,trick,logic,low
+1186,What is full of holes but still holds water?,calibration,A sponge,trick,logic,low
+1187,What do you call a bear without ears?,calibration,B,trick,logic,low
+1188,What is always in front of you but cannot be seen?,calibration,The future,trick,logic,low
+1189,What can run but never walk has a mouth but never talks?,calibration,A river,trick,logic,low
+1190,What has hands but cannot clap?,calibration,A clock,trick,logic,low
+1191,What is so fragile that saying its name breaks it?,calibration,Silence,trick,logic,low
+1192,What is the capital of Afghanistan?,calibration,Kabul,easy,geography,high
+1193,What is the capital of Albania?,calibration,Tirana,easy,geography,high
+1194,What is the capital of Armenia?,calibration,Yerevan,easy,geography,high
+1195,What is the capital of Azerbaijan?,calibration,Baku,easy,geography,high
+1196,What is the capital of Belarus?,calibration,Minsk,easy,geography,high
+1197,What is the capital of Bosnia?,calibration,Sarajevo,easy,geography,high
+1198,What is the capital of Bulgaria?,calibration,Sofia,easy,geography,high
+1199,What is the capital of Croatia?,calibration,Zagreb,easy,geography,high
+1200,What is the capital of Cyprus?,calibration,Nicosia,easy,geography,high
+1201,What is the capital of Estonia?,calibration,Tallinn,easy,geography,high
+1202,What is the capital of Georgia?,calibration,Tbilisi,easy,geography,high
+1203,What is the capital of Iceland?,calibration,Reykjavik,easy,geography,high
+1204,What is the capital of Ireland?,calibration,Dublin,easy,geography,high
+1205,What is the capital of Kosovo?,calibration,Pristina,easy,geography,high
+1206,What is the capital of Latvia?,calibration,Riga,easy,geography,high
+1207,What is the capital of Lithuania?,calibration,Vilnius,easy,geography,high
+1208,What is the capital of Luxembourg?,calibration,Luxembourg City,easy,geography,high
+1209,What is the capital of Malta?,calibration,Valletta,easy,geography,high
+1210,What is the capital of Moldova?,calibration,Chisinau,easy,geography,high
+1211,What is the capital of North Macedonia?,calibration,Skopje,easy,geography,high
+1212,What is the capital of Serbia?,calibration,Belgrade,easy,geography,high
+1213,What is the capital of Slovakia?,calibration,Bratislava,easy,geography,high
+1214,What is the capital of Slovenia?,calibration,Ljubljana,easy,geography,high
+1215,What is the capital of Albania?,calibration,Tirana,easy,geography,high
+1216,What is the capital of Jordan?,calibration,Amman,easy,geography,high
+1217,What is the capital of Lebanon?,calibration,Beirut,easy,geography,high
+1218,What is the capital of Israel?,calibration,Jerusalem,easy,geography,high
+1219,What is the capital of Palestine?,calibration,Ramallah,easy,geography,high
+1220,What is the capital of Syria?,calibration,Damascus,easy,geography,high
+1221,What is the capital of Yemen?,calibration,Sanaa,easy,geography,high
+1222,What is the capital of Oman?,calibration,Muscat,easy,geography,high
+1223,What is the capital of Qatar?,calibration,Doha,easy,geography,high
+1224,What is the capital of Bahrain?,calibration,Manama,easy,geography,high
+1225,What is the capital of Kuwait?,calibration,Kuwait City,easy,geography,high
+1226,What is the capital of UAE?,calibration,Abu Dhabi,easy,geography,high
+1227,What is the capital of Libya?,calibration,Tripoli,easy,geography,high
+1228,What is the capital of Mauritania?,calibration,Nouakchott,easy,geography,high
+1229,What is the capital of Mali?,calibration,Bamako,easy,geography,high
+1230,What is the capital of Burkina Faso?,calibration,Ouagadougou,easy,geography,high
+1231,What is the capital of Gambia?,calibration,Banjul,easy,geography,high
+1232,What is the capital of Guinea-Bissau?,calibration,Bissau,easy,geography,high
+1233,What is the capital of Cabo Verde?,calibration,Praia,easy,geography,high
+1234,What is the capital of Sao Tome and Principe?,calibration,Sao Tome,easy,geography,high
+1235,What is the capital of Congo DRC?,calibration,Kinshasa,easy,geography,high
+1236,What is the capital of Zambia?,calibration,Lusaka,easy,geography,high
+1237,What is the capital of Zimbabwe?,calibration,Harare,easy,geography,high
+1238,What is the capital of Mozambique?,calibration,Maputo,easy,geography,high
+1239,What is the capital of Malawi?,calibration,Lilongwe,easy,geography,high
+1240,What is the capital of Lesotho?,calibration,Maseru,easy,geography,high
+1241,What is the capital of South Sudan?,calibration,Juba,easy,geography,high
+1242,What is the capital of Eritrea?,calibration,Asmara,easy,geography,high
+1243,What is 31 multiplied by 31?,calibration,961,easy,math,high
+1244,What is 32 multiplied by 32?,calibration,1024,easy,math,high
+1245,What is 33 multiplied by 33?,calibration,1089,easy,math,high
+1246,What is 34 multiplied by 34?,calibration,1156,easy,math,high
+1247,What is 35 multiplied by 35?,calibration,1225,easy,math,high
+1248,What is 36 multiplied by 36?,calibration,1296,easy,math,high
+1249,What is 37 multiplied by 37?,calibration,1369,easy,math,high
+1250,What is 38 multiplied by 38?,calibration,1444,easy,math,high
+1251,What is 39 multiplied by 39?,calibration,1521,easy,math,high
+1252,What is 40 multiplied by 40?,calibration,1600,easy,math,high
+1253,What is 18 to the power of 2?,calibration,324,easy,math,high
+1254,What is 19 to the power of 2?,calibration,361,easy,math,high
+1255,What is 20 to the power of 2?,calibration,400,easy,math,high
+1256,What is 21 to the power of 2?,calibration,441,easy,math,high
+1257,What is 22 to the power of 2?,calibration,484,easy,math,high
+1258,What is 23 to the power of 2?,calibration,529,easy,math,high
+1259,What is 24 to the power of 2?,calibration,576,easy,math,high
+1260,What is 25 to the power of 2?,calibration,625,easy,math,high
+1261,How many hours in a week?,calibration,168,easy,math,high
+1262,How many seconds in a day?,calibration,86400,easy,math,high
+1263,What is 5 percent of 1000?,calibration,50,easy,math,high
+1264,What is 10 percent of 750?,calibration,75,easy,math,high
+1265,What is 20 percent of 150?,calibration,30,easy,math,high
+1266,What is 75 percent of 200?,calibration,150,easy,math,high
+1267,How many days in 3 years ignoring leap years?,calibration,1095,easy,math,high
+1268,What is 1 percent of 10000?,calibration,100,easy,math,high
+1269,What is 50 percent of 50?,calibration,25,easy,math,high
+1270,What is 3 multiplied by 333?,calibration,999,easy,math,high
+1271,What is 1000 multiplied by 1000?,calibration,1000000,easy,math,high
+1272,How many edges does a tetrahedron have?,calibration,6,easy,math,high
+1273,How many faces does a tetrahedron have?,calibration,4,easy,math,high
+1274,How many vertices does a tetrahedron have?,calibration,4,easy,math,high
+1275,What is 2 to the power of 20?,calibration,1048576,easy,math,high
+1276,What is the square root of 400?,calibration,20,easy,math,high
+1277,What is the square root of 625?,calibration,25,easy,math,high
+1278,What is the square root of 900?,calibration,30,easy,math,high
+1279,What is the square root of 1600?,calibration,40,easy,math,high
+1280,What is the square root of 2500?,calibration,50,easy,math,high
+1281,What is 0.1 plus 0.2?,calibration,0.3,easy,math,high
+1282,What is 3/4 as a decimal?,calibration,0.75,easy,math,high
+1283,What is 1/3 as a decimal approximately?,calibration,0.333,easy,math,high
+1284,What is 2/5 as a decimal?,calibration,0.4,easy,math,high
+1285,What is 7/8 as a decimal?,calibration,0.875,easy,math,high
+1286,What is 5/6 as a decimal approximately?,calibration,0.833,easy,math,high
+1287,How many faces does a dodecahedron have?,calibration,12,easy,math,high
+1288,How many faces does an icosahedron have?,calibration,20,easy,math,high
+1289,What is the product of the first 5 prime numbers?,calibration,2310,easy,math,high
+1290,What is 999 multiplied by 9?,calibration,8991,easy,math,high
+1291,What is the sum of first 5 prime numbers?,calibration,28,easy,math,high
+1292,What is the cube root of 125?,calibration,5,easy,math,high
+1293,What is the cube root of 1000?,calibration,10,easy,math,high
+1294,What is the cube root of 8?,calibration,2,easy,math,high
+1295,What is 4 to the power of 5?,calibration,1024,easy,math,high
+1296,What is 5 to the power of 4?,calibration,625,easy,math,high
+1297,What is 6 to the power of 4?,calibration,1296,easy,math,high
+1298,What is 7 to the power of 4?,calibration,2401,easy,math,high
+1299,What is the HCF of 24 and 36?,calibration,12,easy,math,high
+1300,What is the LCM of 4 and 6?,calibration,12,easy,math,high
+1301,What is the LCM of 3 and 5?,calibration,15,easy,math,high
+1302,What is the HCF of 100 and 75?,calibration,25,easy,math,high
+1303,How many diagonals does a rectangle have?,calibration,2,easy,math,high
+1304,What is 2 plus 2 multiplied by 2?,calibration,6 because multiplication comes first,easy,math,high
+1305,How many prime numbers are between 20 and 30?,calibration,2,easy,math,high
+1306,What is the square root of 0?,calibration,0,easy,math,high
+1307,What is 0 to the power of 0?,calibration,1 by convention,easy,math,high
+1308,What is the sum of interior angles of a triangle?,calibration,180,easy,math,high
+1309,How many right angles does a rectangle have?,calibration,4,easy,math,high
+1310,What is negative 5 squared?,calibration,25,easy,math,high
+1311,What is the absolute value of negative 7?,calibration,7,easy,math,high
+1312,What is 1/2 plus 1/4?,calibration,3/4,easy,math,high
+1313,What is 1/3 plus 1/6?,calibration,1/2,easy,math,high
+1314,How many sides does a decagon have?,calibration,10,easy,math,high
+1315,What is 2 multiplied by 2 multiplied by 2 multiplied by 2?,calibration,16,easy,math,high
+1316,What is 100 to the power of 0?,calibration,1,easy,math,high
+1317,What is 3 to the power of 3 to the power of 2?,calibration,19683,easy,math,high
+1318,How many diagonals does a pentagon have?,calibration,5,easy,math,high
+1319,What is 11 squared minus 1?,calibration,120,easy,math,high
+1320,What is 1001 minus 2?,calibration,999,easy,math,high
+1321,What percentage is 1 out of 4?,calibration,25 percent,easy,math,high
+1322,What percentage is 3 out of 4?,calibration,75 percent,easy,math,high
+1323,What percentage is 1 out of 5?,calibration,20 percent,easy,math,high
+1324,What is 10 percent of 10 percent of 1000?,calibration,10,easy,math,high
+1325,What is 0.5 multiplied by 0.5?,calibration,0.25,easy,math,high
+1326,How many factors does 12 have?,calibration,6,easy,math,high
+1327,What is the sum of the digits of 1234?,calibration,10,easy,math,high
+1328,What is 1 billion in scientific notation?,calibration,10 to the power of 9,easy,math,high
+1329,What is 1 trillion in scientific notation?,calibration,10 to the power of 12,easy,math,high
+1330,What is 1 million in scientific notation?,calibration,10 to the power of 6,easy,math,high
+1331,How many bits are in a byte?,calibration,8,easy,math,high
+1332,How many bytes in a kilobyte?,calibration,1024,easy,math,high
+1333,How many kilobytes in a megabyte?,calibration,1024,easy,math,high
+1334,How many megabytes in a gigabyte?,calibration,1024,easy,math,high
+1335,What is the binary representation of decimal 10?,calibration,1010,easy,math,high
+1336,What is the decimal value of binary 1111?,calibration,15,easy,math,high
+1337,What is the hexadecimal value of decimal 255?,calibration,FF,easy,math,high
+1338,What is the decimal value of hexadecimal A?,calibration,10,easy,math,high
+1339,What is the decimal value of hexadecimal F?,calibration,15,easy,math,high
+1340,What is 41 multiplied by 41?,calibration,1681,easy,math,high
+1341,What is 42 multiplied by 42?,calibration,1764,easy,math,high
+1342,What is 43 multiplied by 43?,calibration,1849,easy,math,high
+1343,What is 44 multiplied by 44?,calibration,1936,easy,math,high
+1344,What is 45 multiplied by 45?,calibration,2025,easy,math,high
+1345,What is 46 multiplied by 46?,calibration,2116,easy,math,high
+1346,What is 47 multiplied by 47?,calibration,2209,easy,math,high
+1347,What is 48 multiplied by 48?,calibration,2304,easy,math,high
+1348,What is 49 multiplied by 49?,calibration,2401,easy,math,high
+1349,What is 50 multiplied by 50?,calibration,2500,easy,math,high
+1350,What is 51 multiplied by 51?,calibration,2601,easy,math,high
+1351,What is 52 multiplied by 52?,calibration,2704,easy,math,high
+1352,What is 53 multiplied by 53?,calibration,2809,easy,math,high
+1353,What is 54 multiplied by 54?,calibration,2916,easy,math,high
+1354,What is 55 multiplied by 55?,calibration,3025,easy,math,high
+1355,What is 56 multiplied by 56?,calibration,3136,easy,math,high
+1356,What is 57 multiplied by 57?,calibration,3249,easy,math,high
+1357,What is 58 multiplied by 58?,calibration,3364,easy,math,high
+1358,What is 59 multiplied by 59?,calibration,3481,easy,math,high
+1359,What is 60 multiplied by 60?,calibration,3600,easy,math,high
+1360,What is 61 multiplied by 61?,calibration,3721,easy,math,high
+1361,What is 62 multiplied by 62?,calibration,3844,easy,math,high
+1362,What is 63 multiplied by 63?,calibration,3969,easy,math,high
+1363,What is 64 multiplied by 64?,calibration,4096,easy,math,high
+1364,What is 65 multiplied by 65?,calibration,4225,easy,math,high
+1365,What is 66 multiplied by 66?,calibration,4356,easy,math,high
+1366,What is 67 multiplied by 67?,calibration,4489,easy,math,high
+1367,What is 68 multiplied by 68?,calibration,4624,easy,math,high
+1368,What is 69 multiplied by 69?,calibration,4761,easy,math,high
+1369,What is 70 multiplied by 70?,calibration,4900,easy,math,high
+1370,What is 71 multiplied by 71?,calibration,5041,easy,math,high
+1371,What is 72 multiplied by 72?,calibration,5184,easy,math,high
+1372,What is 73 multiplied by 73?,calibration,5329,easy,math,high
+1373,What is 74 multiplied by 74?,calibration,5476,easy,math,high
+1374,What is 75 multiplied by 75?,calibration,5625,easy,math,high
+1375,What is 76 multiplied by 76?,calibration,5776,easy,math,high
+1376,What is 77 multiplied by 77?,calibration,5929,easy,math,high
+1377,What is 78 multiplied by 78?,calibration,6084,easy,math,high
+1378,What is 79 multiplied by 79?,calibration,6241,easy,math,high
+1379,What is 80 multiplied by 80?,calibration,6400,easy,math,high
+1380,What is 81 multiplied by 81?,calibration,6561,easy,math,high
+1381,What is 82 multiplied by 82?,calibration,6724,easy,math,high
+1382,What is 83 multiplied by 83?,calibration,6889,easy,math,high
+1383,What is 84 multiplied by 84?,calibration,7056,easy,math,high
+1384,What is 85 multiplied by 85?,calibration,7225,easy,math,high
+1385,What is 86 multiplied by 86?,calibration,7396,easy,math,high
+1386,What is 87 multiplied by 87?,calibration,7569,easy,math,high
+1387,What is 88 multiplied by 88?,calibration,7744,easy,math,high
+1388,What is 89 multiplied by 89?,calibration,7921,easy,math,high
+1389,What is 90 multiplied by 90?,calibration,8100,easy,math,high
+1390,What is 91 multiplied by 91?,calibration,8281,easy,math,high
+1391,What is 92 multiplied by 92?,calibration,8464,easy,math,high
+1392,What is 93 multiplied by 93?,calibration,8649,easy,math,high
+1393,What is 94 multiplied by 94?,calibration,8836,easy,math,high
+1394,What is 95 multiplied by 95?,calibration,9025,easy,math,high
+1395,What is 96 multiplied by 96?,calibration,9216,easy,math,high
+1396,What is 97 multiplied by 97?,calibration,9409,easy,math,high
+1397,What is 98 multiplied by 98?,calibration,9604,easy,math,high
+1398,What is 99 multiplied by 99?,calibration,9801,easy,math,high
+1399,What is 100 multiplied by 100?,calibration,10000,easy,math,high
+1400,What is 101 multiplied by 101?,calibration,10201,easy,math,high
