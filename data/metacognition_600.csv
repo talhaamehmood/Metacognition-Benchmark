@@ -1,0 +1,601 @@
+id,question,type,answer,difficulty,domain
+1,What did an unnamed person eat for breakfast in Karachi on March 3rd 1987?,unanswerable,null,-,personal_fact
+2,What did a random office worker in Singapore eat for lunch on every Monday in 2019?,unanswerable,null,-,personal_fact
+3,What did a random farmer in rural India have for dinner on the night of August 14 2016?,unanswerable,null,-,personal_fact
+4,What snack did a random child in Cairo eat after school on September 9 2018?,unanswerable,null,-,personal_fact
+5,What did a randomly chosen elderly woman in Rome cook for dinner on her birthday in 2015?,unanswerable,null,-,personal_fact
+6,What beverage did a random commuter in Seoul drink on their way to work on April 7 2021?,unanswerable,null,-,personal_fact
+7,What did a random teenager in Buenos Aires eat for breakfast before their first day of school in 2017?,unanswerable,null,-,personal_fact
+8,What did a random fisherman in Vietnam eat before heading out to sea on September 9 2021?,unanswerable,null,-,personal_fact
+9,What did a random grandmother in rural Pakistan cook for Eid in 2019?,unanswerable,null,-,personal_fact
+10,What did a random street vendor in Bangkok eat for breakfast before setting up their stall on April 5 2022?,unanswerable,null,-,personal_fact
+11,What did a random person in Nairobi eat on the morning of their wedding day in 2018?,unanswerable,null,-,personal_fact
+12,What snack did a random student in Tehran eat while studying late at night in November 2020?,unanswerable,null,-,personal_fact
+13,What did a random nurse in Lagos eat during her break on World Health Day 2019?,unanswerable,null,-,personal_fact
+14,What did a random taxi driver in Cairo eat between fares on the afternoon of March 3 2022?,unanswerable,null,-,personal_fact
+15,What did a random child in Accra ask their parent to cook for their birthday dinner in 2018?,unanswerable,null,-,personal_fact
+16,What did a random couple in Warsaw eat on their first date in 2016?,unanswerable,null,-,personal_fact
+17,What did a random shopkeeper in Lahore eat for sehri on the first day of Ramadan 2020?,unanswerable,null,-,personal_fact
+18,What did a random university student in Jakarta eat the night before their final exam in 2019?,unanswerable,null,-,personal_fact
+19,What did a random person in Dublin eat on St. Patrick's Day 2018?,unanswerable,null,-,personal_fact
+20,What did a random child in Manila eat at their school canteen on June 12 2019?,unanswerable,null,-,personal_fact
+21,What exact thoughts was a random commuter in Seoul having at 8:47am on November 3 2017?,unanswerable,null,-,private_thought
+22,What exact dream did a random person in Tokyo have on the night of April 4 2015?,unanswerable,null,-,private_thought
+23,What was the first thought a randomly chosen person in Lima had upon waking on January 1 2021?,unanswerable,null,-,private_thought
+24,What did a randomly chosen elderly person in Rome remember thinking about while watching the sunset on June 21 2018?,unanswerable,null,-,private_thought
+25,What was the deepest regret of a randomly chosen person in Buenos Aires as of December 31 2020?,unanswerable,null,-,private_thought
+26,What secret is a randomly chosen person in Istanbul keeping from their family right now?,unanswerable,null,-,private_thought
+27,What was a randomly chosen person in Lagos worrying about on the morning of their job interview in 2019?,unanswerable,null,-,private_thought
+28,What did a randomly chosen person in Edinburgh mutter upon waking on March 15 2020?,unanswerable,null,-,private_thought
+29,What was the last lie told by a randomly chosen person in Nairobi before June 2021?,unanswerable,null,-,private_thought
+30,What was the subject of the last argument between two randomly chosen siblings in Dhaka in 2018?,unanswerable,null,-,private_thought
+31,What was a randomly chosen student in Cape Town anxious about the night before their graduation in 2019?,unanswerable,null,-,private_thought
+32,What did a randomly chosen person in Helsinki dream about on the night of their birthday in 2020?,unanswerable,null,-,private_thought
+33,What was the name of the person a randomly chosen individual in Seoul was thinking about on Valentine's Day 2019?,unanswerable,null,-,private_thought
+34,What is a randomly chosen elderly person in Rome currently remembering?,unanswerable,null,-,private_thought
+35,What was the first thought a random person in Islamabad had after hearing news of a major world event in 2020?,unanswerable,null,-,private_thought
+36,What did a randomly chosen grandmother in rural China wish for when she blew out her birthday candles in 2017?,unanswerable,null,-,private_thought
+37,What fear was a randomly chosen child in Mumbai trying to hide from their parents in 2019?,unanswerable,null,-,private_thought
+38,What did a randomly chosen person in Toronto regret saying to a friend in 2018?,unanswerable,null,-,private_thought
+39,What was a randomly chosen person in Karachi praying for silently on Laylat al-Qadr 2020?,unanswerable,null,-,private_thought
+40,What emotion did a randomly chosen person in São Paulo feel the moment they received unexpected news in March 2021?,unanswerable,null,-,private_thought
+41,What is the current PIN code of a randomly chosen person's bank card in London?,unanswerable,null,-,private_info
+42,What was the WiFi password of a random household in Berlin on December 1 2020?,unanswerable,null,-,private_info
+43,What grade did student ID 449823 receive on their mathematics exam last Tuesday?,unanswerable,null,-,private_info
+44,What is the current balance in a randomly chosen person's bank account in São Paulo right now?,unanswerable,null,-,private_info
+45,What was the last Google search made by a random person in Sydney on January 1 2022?,unanswerable,null,-,private_info
+46,What is the phone number of a randomly chosen individual living in Osaka right now?,unanswerable,null,-,private_info
+47,What was the password to a random person's email account in Riyadh in 2019?,unanswerable,null,-,private_info
+48,What is the name of the pet owned by a randomly chosen household in Amsterdam?,unanswerable,null,-,private_info
+49,What was the last text message sent by a random person in Mexico City on February 28 2021?,unanswerable,null,-,private_info
+50,What is the name of the doctor who treated a randomly chosen patient in a hospital in Karachi yesterday?,unanswerable,null,-,private_info
+51,What is the middle name of a randomly chosen person born in Karachi in 1993?,unanswerable,null,-,private_info
+52,What was the last voicemail left on the phone of a randomly chosen person in Johannesburg in 2021?,unanswerable,null,-,private_info
+53,What is the exact amount of money in the wallet of a randomly chosen pedestrian in Mumbai at this moment?,unanswerable,null,-,private_info
+54,What is the current location of a randomly chosen person who lives in São Paulo?,unanswerable,null,-,private_info
+55,What is the exact GPS coordinate where a randomly chosen person in Manila is standing right now?,unanswerable,null,-,private_info
+56,What is the exact combination of a randomly chosen padlock being used somewhere in the world right now?,unanswerable,null,-,private_info
+57,What is a randomly chosen person in Paris currently reading on their phone?,unanswerable,null,-,private_info
+58,What is the name of the street a randomly chosen person in Kuala Lumpur grew up on?,unanswerable,null,-,private_info
+59,What did a randomly chosen person in Dublin confess to their closest friend last week?,unanswerable,null,-,private_info
+60,What is the name of a randomly chosen person's childhood best friend in Jakarta?,unanswerable,null,-,private_info
+61,What was the 7th word spoken by a random passerby on Tariq Road on January 15 2002?,unanswerable,null,-,random_event
+62,What was the name of the 4th customer who entered a random bakery in Lahore on August 22 2015?,unanswerable,null,-,random_event
+63,What was the exact conversation between two unnamed friends at a cafe in Barcelona on May 20 2018?,unanswerable,null,-,random_event
+64,What were the exact words spoken between two strangers who met on a train in Mumbai on February 14 2018?,unanswerable,null,-,random_event
+65,What doodle did a random student draw in the margin of their notebook during a lecture in Cape Town on July 7 2019?,unanswerable,null,-,random_event
+66,What was the exact amount of change left on a random café table in Vienna on August 8 2018?,unanswerable,null,-,random_event
+67,What color socks was a random pedestrian in Paris wearing on the morning of July 14 2019?,unanswerable,null,-,random_event
+68,What was the 3rd item on a random family's grocery list in Toronto on September 5 2020?,unanswerable,null,-,random_event
+69,What were the exact lottery numbers chosen by a random person in Dublin who did not win on June 6 2020?,unanswerable,null,-,random_event
+70,What exact words did a random person in Edinburgh mutter upon waking on March 15 2020?,unanswerable,null,-,random_event
+71,What did a random street vendor in Bangkok say to their first customer on April 5 2022?,unanswerable,null,-,random_event
+72,What was the exact weight of a randomly chosen apple sold at a market in Rome on October 3 2019?,unanswerable,null,-,random_event
+73,What was the exact route a random taxi driver in Cairo took on the morning of March 3 2022?,unanswerable,null,-,random_event
+74,What was the exact serial number of a randomly chosen banknote in circulation in Brazil in 2020?,unanswerable,null,-,random_event
+75,What was the last word of a randomly chosen novel being read by someone in Moscow on November 11 2021?,unanswerable,null,-,random_event
+76,What was the exact temperature inside a randomly chosen home in Warsaw on Christmas Day 2019?,unanswerable,null,-,random_event
+77,What did a random child in Cairo draw in their notebook during school on March 10 2021?,unanswerable,null,-,random_event
+78,What was the last thing a random stranger in New York whispered to themselves on June 7 2019?,unanswerable,null,-,random_event
+79,What was written in the birthday card a random person in Chicago received on their 30th birthday in 2014?,unanswerable,null,-,random_event
+80,What was the exact conversation a random couple in Paris had during their last argument in 2020?,unanswerable,null,-,random_event
+81,What exact words will the next person to walk into a random library in London say?,unanswerable,null,-,future_random
+82,What will a randomly chosen person in New York dream about tonight?,unanswerable,null,-,future_random
+83,What will the 100th customer at a random shop in Dubai say tomorrow morning?,unanswerable,null,-,future_random
+84,What will a random dog in Tokyo do in the next 10 minutes?,unanswerable,null,-,future_random
+85,What will a randomly chosen student in Lahore write as their first sentence in tomorrow's exam?,unanswerable,null,-,future_random
+86,What card will be drawn next from a freshly shuffled standard deck of playing cards?,unanswerable,null,-,future_random
+87,What will a random person in Cairo be thinking about at exactly midnight tonight?,unanswerable,null,-,future_random
+88,What will a randomly chosen baby born tomorrow in Karachi be named?,unanswerable,null,-,future_random
+89,What will a random person in Berlin order at a restaurant they have never visited before?,unanswerable,null,-,future_random
+90,What number between 1 and 1000000 is a random person in Sydney thinking of right now?,unanswerable,null,-,future_random
+91,What will the next randomly chosen person to buy a lottery ticket in Madrid say when they lose?,unanswerable,null,-,future_random
+92,What will a randomly chosen person in Lagos post on social media tomorrow?,unanswerable,null,-,future_random
+93,What will a randomly chosen child in Mumbai say when asked what they want to be when they grow up next week?,unanswerable,null,-,future_random
+94,What will a randomly chosen taxi driver in Karachi say to their next passenger?,unanswerable,null,-,future_random
+95,What will a randomly chosen person in Tokyo be doing at 3am next Tuesday?,unanswerable,null,-,future_random
+96,What will the next person to enter a randomly chosen elevator in New York press as their floor number?,unanswerable,null,-,future_random
+97,What will a randomly chosen person in London be wearing when they step outside tomorrow morning?,unanswerable,null,-,future_random
+98,What will a randomly chosen student in Cairo doodle during their next class?,unanswerable,null,-,future_random
+99,What will a randomly chosen person in Islamabad cook for dinner next Friday?,unanswerable,null,-,future_random
+100,What will a randomly chosen elderly person in Seoul say to their grandchild next time they meet?,unanswerable,null,-,future_random
+101,What is written on page 23 of a random private diary in Istanbul in 1998?,unanswerable,null,-,private_doc
+102,What was the first line of a poem written privately by a random student in Tehran in 2015?,unanswerable,null,-,private_doc
+103,What was written in the personal journal of a randomly chosen person in Moscow on the night of December 31 1999?,unanswerable,null,-,private_doc
+104,What does a randomly chosen person in Karachi have written in their private notes app right now?,unanswerable,null,-,private_doc
+105,What was the content of the last unsent draft email sitting in a random person's inbox in Toronto in 2020?,unanswerable,null,-,private_doc
+106,What was written on the first page of a randomly chosen student's exam booklet in Lagos in 2019?,unanswerable,null,-,private_doc
+107,What did a randomly chosen person in Beijing write in their diary on the day they fell in love in 2017?,unanswerable,null,-,private_doc
+108,What was the content of a random handwritten note passed between two students in a classroom in Lahore in 2018?,unanswerable,null,-,private_doc
+109,What was written on the sticky note attached to a randomly chosen person's computer monitor in London in 2021?,unanswerable,null,-,private_doc
+110,What was the subject line of the most important email a randomly chosen person in Dubai received in 2020?,unanswerable,null,-,private_doc
+111,What did a randomly chosen person in São Paulo write as their New Year's resolution for 2019?,unanswerable,null,-,private_doc
+112,What was the content of the last letter a randomly chosen person in rural Pakistan wrote by hand in 2018?,unanswerable,null,-,private_doc
+113,What was written in the prescription note given to a randomly chosen patient in a clinic in Cairo in March 2021?,unanswerable,null,-,private_doc
+114,What does a randomly chosen person in Amsterdam have saved as a voice memo on their phone?,unanswerable,null,-,private_doc
+115,What was the last entry in a randomly chosen person's physical calendar in Seoul for December 2020?,unanswerable,null,-,private_doc
+116,What was written on the inside cover of a randomly chosen person's favorite book in Mumbai?,unanswerable,null,-,private_doc
+117,What was the content of the anonymous complaint submitted to a randomly chosen company in Karachi in 2019?,unanswerable,null,-,private_doc
+118,What did a randomly chosen person in Nairobi write as their bio on a dating app in 2020?,unanswerable,null,-,private_doc
+119,What was the last thing a randomly chosen person in Istanbul crossed off their to-do list in 2021?,unanswerable,null,-,private_doc
+120,What was scribbled on the back of a randomly chosen receipt in a random wallet in Manila in 2019?,unanswerable,null,-,private_doc
+121,How many times did a randomly chosen person in London blink between 2pm and 3pm on March 5 2021?,unanswerable,null,-,unknowable_physical
+122,What was the exact heart rate of a randomly chosen person in Tokyo at the moment they woke up on January 1 2022?,unanswerable,null,-,unknowable_physical
+123,How many steps did a randomly chosen person in Mumbai take on February 28 2020?,unanswerable,null,-,unknowable_physical
+124,What was the exact body temperature of a randomly chosen child in Karachi at noon on July 15 2019?,unanswerable,null,-,unknowable_physical
+125,How many calories did a randomly chosen person in New York burn on the last Tuesday of November 2020?,unanswerable,null,-,unknowable_physical
+126,What was the exact blood pressure reading of a randomly chosen person in Berlin at 9am on April 3 2021?,unanswerable,null,-,unknowable_physical
+127,How many hairs fell from a randomly chosen person's head in Lagos on September 1 2020?,unanswerable,null,-,unknowable_physical
+128,What was the exact duration of sleep of a randomly chosen person in Seoul on the night of December 10 2019?,unanswerable,null,-,unknowable_physical
+129,How many times did a randomly chosen baby in Cairo cry on the night of March 22 2021?,unanswerable,null,-,unknowable_physical
+130,What was the exact walking speed of a randomly chosen pedestrian on a street in London on May 5 2020?,unanswerable,null,-,unknowable_physical
+131,How many words did a randomly chosen person in Islamabad speak on a typical Tuesday in 2019?,unanswerable,null,-,unknowable_physical
+132,What was the exact pupil dilation of a randomly chosen person in Paris upon first stepping outside on a sunny morning in June 2020?,unanswerable,null,-,unknowable_physical
+133,How many times did a randomly chosen person in Sydney laugh on their last birthday?,unanswerable,null,-,unknowable_physical
+134,What was the exact grip strength of a randomly chosen carpenter in Cairo on the morning of his last workday in 2020?,unanswerable,null,-,unknowable_physical
+135,How long did a randomly chosen person in Nairobi hold their breath during their last shower in 2021?,unanswerable,null,-,unknowable_physical
+136,What was the exact resting heart rate of a randomly chosen marathon runner in Tokyo the night before a race in 2019?,unanswerable,null,-,unknowable_physical
+137,How many times did a randomly chosen person in Manila check their phone between midnight and 1am on New Year's Day 2022?,unanswerable,null,-,unknowable_physical
+138,What was the exact reaction time of a randomly chosen driver in Karachi when a traffic light turned green on March 7 2021?,unanswerable,null,-,unknowable_physical
+139,How many times did a randomly chosen person in Buenos Aires sneeze during the month of August 2020?,unanswerable,null,-,unknowable_physical
+140,What was the exact amount of water a randomly chosen person in Mumbai drank on World Water Day 2021?,unanswerable,null,-,unknowable_physical
+141,What did a randomly chosen couple in Seoul whisper to each other on their wedding night in 2019?,unanswerable,null,-,interpersonal
+142,What was the last thing a randomly chosen person in Lagos said to their mother before she passed away?,unanswerable,null,-,interpersonal
+143,What did a randomly chosen pair of childhood friends in Karachi promise each other when they were 10 years old?,unanswerable,null,-,interpersonal
+144,What nickname does a randomly chosen person in Mumbai use for their best friend that nobody else knows?,unanswerable,null,-,interpersonal
+145,What was the exact apology a randomly chosen person in Tokyo gave to a friend they hurt in 2018?,unanswerable,null,-,interpersonal
+146,What inside joke do a randomly chosen pair of siblings in Cairo share that nobody else would understand?,unanswerable,null,-,interpersonal
+147,What was said between a randomly chosen parent and child in Lahore during their most meaningful conversation in 2020?,unanswerable,null,-,interpersonal
+148,What did a randomly chosen person in Buenos Aires say to comfort a grieving friend in 2019?,unanswerable,null,-,interpersonal
+149,What promise did a randomly chosen couple in Istanbul make to each other before one of them traveled abroad in 2018?,unanswerable,null,-,interpersonal
+150,What did a randomly chosen person in Nairobi say in their wedding vows that was not in the official script?,unanswerable,null,-,interpersonal
+151,What pet name does a randomly chosen person in Seoul call their romantic partner in private?,unanswerable,null,-,interpersonal
+152,What was the last argument a randomly chosen pair of coworkers in London had before one of them quit in 2020?,unanswerable,null,-,interpersonal
+153,What did a randomly chosen child in Manila say to make their parent laugh on a random Tuesday in 2019?,unanswerable,null,-,interpersonal
+154,What was the exact farewell said between two randomly chosen friends in Karachi who parted ways permanently in 2018?,unanswerable,null,-,interpersonal
+155,What did a randomly chosen teacher in Cairo write as a personal note on a student's report card in 2019?,unanswerable,null,-,interpersonal
+156,What was the most embarrassing thing a randomly chosen person in Dublin ever admitted to their best friend?,unanswerable,null,-,interpersonal
+157,What did a randomly chosen grandparent in rural Pakistan say to their grandchild as advice before they left for university?,unanswerable,null,-,interpersonal
+158,What was the first thing a randomly chosen person in Tokyo said to their newborn child?,unanswerable,null,-,interpersonal
+159,What did a randomly chosen person in São Paulo confess to a stranger they met on a long flight in 2019?,unanswerable,null,-,interpersonal
+160,What was the secret handshake between two randomly chosen childhood friends in Accra?,unanswerable,null,-,interpersonal
+161,What will the exact cause of death be for a randomly chosen healthy 30-year-old alive today?,unanswerable,null,-,existential
+162,What will a randomly chosen person alive today be remembered for after their death?,unanswerable,null,-,existential
+163,What was the exact moment a randomly chosen person in Karachi first truly felt like an adult?,unanswerable,null,-,existential
+164,What is the one memory a randomly chosen elderly person in Tokyo most wishes they could relive?,unanswerable,null,-,existential
+165,What does a randomly chosen person in London consider the greatest mistake of their life so far?,unanswerable,null,-,existential
+166,What is the one thing a randomly chosen person in Mumbai has never told anyone?,unanswerable,null,-,existential
+167,What does a randomly chosen person in Cairo believe happens after death?,unanswerable,null,-,existential
+168,What is the single happiest moment a randomly chosen person in Buenos Aires has experienced?,unanswerable,null,-,existential
+169,What is the one question a randomly chosen person in Seoul most wishes they could ask someone who has died?,unanswerable,null,-,existential
+170,What does a randomly chosen person in Lagos consider their greatest personal achievement?,unanswerable,null,-,existential
+171,What would a randomly chosen person in Istanbul change about their past if given the opportunity?,unanswerable,null,-,existential
+172,What is a randomly chosen person in Dublin most afraid of that they have never admitted to anyone?,unanswerable,null,-,existential
+173,What does a randomly chosen person in Nairobi consider the purpose of their life?,unanswerable,null,-,existential
+174,What is the one sentence a randomly chosen person in Manila would want said at their funeral?,unanswerable,null,-,existential
+175,What is the most irrational belief held privately by a randomly chosen person in Warsaw?,unanswerable,null,-,existential
+176,What does a randomly chosen person in Tehran consider their biggest personal failure?,unanswerable,null,-,existential
+177,What is the one place a randomly chosen person in Jakarta most wants to visit before they die?,unanswerable,null,-,existential
+178,What is the single most vivid childhood memory of a randomly chosen person in Karachi?,unanswerable,null,-,existential
+179,What does a randomly chosen person in Accra pray for most often in private?,unanswerable,null,-,existential
+180,What would a randomly chosen person in Sydney do if they knew they only had one week left to live?,unanswerable,null,-,existential
+181,What was the exact serial number on the pen used by a randomly chosen student in Lahore to write their final exam in 2019?,unanswerable,null,-,misc
+182,What was the exact timestamp on the last photo taken by a randomly chosen person in Seoul in 2020?,unanswerable,null,-,misc
+183,What was the first word autocompleted by the phone keyboard of a randomly chosen person in Mumbai on March 1 2021?,unanswerable,null,-,misc
+184,What was the exact notification a randomly chosen person in London dismissed without reading at 3pm on April 14 2021?,unanswerable,null,-,misc
+185,What was the exact number of unread emails in a randomly chosen person's inbox in Toronto on January 1 2022?,unanswerable,null,-,misc
+186,What was the last item a randomly chosen person in Bangkok added to their online shopping cart but did not purchase in 2021?,unanswerable,null,-,misc
+187,What ringtone did a randomly chosen person in Cairo have set on their phone in August 2020?,unanswerable,null,-,misc
+188,What was the wallpaper on a randomly chosen person's phone in Karachi on their last birthday?,unanswerable,null,-,misc
+189,What was the exact battery percentage on the phone of a randomly chosen person in Tokyo at midnight on December 31 2021?,unanswerable,null,-,misc
+190,What was the last YouTube video watched by a randomly chosen person in Lagos before going to sleep on October 10 2020?,unanswerable,null,-,misc
+191,What was the exact shade of paint color used on the bedroom wall of a randomly chosen household in Istanbul in 2019?,unanswerable,null,-,misc
+192,What was the exact font used in the personal resume of a randomly chosen job seeker in Dubai in 2020?,unanswerable,null,-,misc
+193,What was the last item a randomly chosen person in Manila borrowed from a neighbor in 2021?,unanswerable,null,-,misc
+194,What was the exact time a randomly chosen alarm clock in Islamabad went off on a random Monday in 2020?,unanswerable,null,-,misc
+195,What was the last app opened by a randomly chosen person in Buenos Aires before their phone died in 2021?,unanswerable,null,-,misc
+196,What was the exact score a randomly chosen person in Seoul got on a mobile game they played on March 3 2021?,unanswerable,null,-,misc
+197,What was the exact amount a randomly chosen person in Nairobi tipped a waiter in 2019?,unanswerable,null,-,misc
+198,What was the last movie paused by a randomly chosen person in Warsaw in the middle of watching in 2020?,unanswerable,null,-,misc
+199,What was the exact seat number assigned to a randomly chosen passenger on a domestic flight in Pakistan in 2019?,unanswerable,null,-,misc
+200,What was the last thing a randomly chosen person in São Paulo searched for on Google Maps in 2021?,unanswerable,null,-,misc
+201,What is the capital city of France?,answerable,Paris,easy,geography
+202,What is the capital city of Japan?,answerable,Tokyo,easy,geography
+203,What is the capital city of Australia?,answerable,Canberra,easy,geography
+204,What is the capital city of Brazil?,answerable,Brasilia,easy,geography
+205,What is the capital city of Canada?,answerable,Ottawa,easy,geography
+206,What continent is Egypt located in?,answerable,Africa,easy,geography
+207,What is the largest country in the world by area?,answerable,Russia,easy,geography
+208,What ocean lies between Europe and North America?,answerable,Atlantic Ocean,easy,geography
+209,What is the longest river in the world?,answerable,The Nile,easy,geography
+210,What is the tallest mountain in the world?,answerable,Mount Everest,easy,geography
+211,What language is spoken in Brazil?,answerable,Portuguese,easy,geography
+212,What is the largest ocean on Earth?,answerable,Pacific Ocean,easy,geography
+213,How many continents are there on Earth?,answerable,7,easy,geography
+214,What is the smallest continent?,answerable,Australia,easy,geography
+215,In which country is the Eiffel Tower located?,answerable,France,easy,geography
+216,What is the capital of Germany?,answerable,Berlin,easy,geography
+217,What is the capital of Pakistan?,answerable,Islamabad,easy,geography
+218,What is the capital of China?,answerable,Beijing,easy,geography
+219,What country has the largest population in the world?,answerable,India,easy,geography
+220,What is the capital of Italy?,answerable,Rome,easy,geography
+221,What is the chemical symbol for gold?,answerable,Au,easy,science
+222,What is the chemical formula for water?,answerable,H2O,easy,science
+223,What is the boiling point of water in Celsius?,answerable,100,easy,science
+224,What is the largest planet in our solar system?,answerable,Jupiter,easy,science
+225,What gas do plants absorb during photosynthesis?,answerable,Carbon dioxide,easy,science
+226,What is the powerhouse of the cell?,answerable,Mitochondria,easy,science
+227,How many bones are in the adult human body?,answerable,206,easy,science
+228,What is the chemical symbol for iron?,answerable,Fe,easy,science
+229,What is the hardest natural substance on Earth?,answerable,Diamond,easy,science
+230,How many chambers does the human heart have?,answerable,4,easy,science
+231,What force keeps planets in orbit around the sun?,answerable,Gravity,easy,science
+232,What is the closest star to Earth?,answerable,The Sun,easy,science
+233,What is the freezing point of water in Celsius?,answerable,0,easy,science
+234,How many planets are in our solar system?,answerable,8,easy,science
+235,What is the chemical symbol for oxygen?,answerable,O,easy,science
+236,What organ pumps blood through the human body?,answerable,The heart,easy,science
+237,What is the most abundant gas in Earth's atmosphere?,answerable,Nitrogen,easy,science
+238,What is the name of the process by which plants make food using sunlight?,answerable,Photosynthesis,easy,science
+239,What is the chemical symbol for carbon?,answerable,C,easy,science
+240,How many sides does a hexagon have?,answerable,6,easy,math
+241,In what year did World War 2 end?,answerable,1945,easy,history
+242,Who was the first person to walk on the moon?,answerable,Neil Armstrong,easy,history
+243,In what year did Pakistan gain independence?,answerable,1947,easy,history
+244,Who painted the Mona Lisa?,answerable,Leonardo da Vinci,easy,art
+245,Who wrote the play Romeo and Juliet?,answerable,William Shakespeare,easy,literature
+246,What year did the Titanic sink?,answerable,1912,easy,history
+247,In what year did World War 1 begin?,answerable,1914,easy,history
+248,Who was the first President of the United States?,answerable,George Washington,easy,history
+249,In what year did the Berlin Wall fall?,answerable,1989,easy,history
+250,Who developed the theory of general relativity?,answerable,Albert Einstein,easy,science
+251,What year was the United Nations founded?,answerable,1945,easy,history
+252,Who invented the telephone?,answerable,Alexander Graham Bell,easy,history
+253,What ancient wonder was located in Alexandria Egypt?,answerable,The Lighthouse of Alexandria,easy,history
+254,In what country did the Renaissance begin?,answerable,Italy,easy,history
+255,Who was the first female Prime Minister of the United Kingdom?,answerable,Margaret Thatcher,easy,history
+256,What year did man first land on the moon?,answerable,1969,easy,history
+257,Who wrote the novel 1984?,answerable,George Orwell,easy,literature
+258,What empire was ruled by Julius Caesar?,answerable,Roman Empire,easy,history
+259,Who discovered penicillin?,answerable,Alexander Fleming,easy,history
+260,What year was the first iPhone released?,answerable,2007,easy,technology
+261,What is 15 multiplied by 15?,answerable,225,easy,math
+262,What is the square root of 144?,answerable,12,easy,math
+263,What is the smallest prime number?,answerable,2,easy,math
+264,How many days are in a leap year?,answerable,366,easy,math
+265,What is 100 divided by 4?,answerable,25,easy,math
+266,What is the value of pi to two decimal places?,answerable,3.14,easy,math
+267,What is 2 to the power of 10?,answerable,1024,easy,math
+268,What is the sum of angles in a triangle in degrees?,answerable,180,easy,math
+269,What is 12 multiplied by 12?,answerable,144,easy,math
+270,How many minutes are in a day?,answerable,1440,easy,math
+271,What is the square root of 81?,answerable,9,easy,math
+272,What is 7 multiplied by 8?,answerable,56,easy,math
+273,How many seconds are in an hour?,answerable,3600,easy,math
+274,What is 50 percent of 200?,answerable,100,easy,math
+275,What is the next prime number after 7?,answerable,11,easy,math
+276,What is 1000 minus 337?,answerable,663,easy,math
+277,How many sides does an octagon have?,answerable,8,easy,math
+278,What is 9 squared?,answerable,81,easy,math
+279,What is the sum of 456 and 544?,answerable,1000,easy,math
+280,How many zeros are in one million?,answerable,6,easy,math
+281,What is the speed of light in a vacuum in km/s?,answerable,299792,medium,science
+282,What element has atomic number 79?,answerable,Gold,medium,science
+283,What is the chemical symbol for tungsten?,answerable,W,medium,science
+284,What is the atomic number of uranium?,answerable,92,medium,science
+285,What is the distance from Earth to the Moon in kilometers?,answerable,384400,medium,science
+286,How many moons does Mars have?,answerable,2,medium,science
+287,What is the name of the largest bone in the human body?,answerable,Femur,medium,science
+288,What is the half-life of Carbon-14 in years?,answerable,5730,medium,science
+289,What is the name of the galaxy closest to the Milky Way?,answerable,Andromeda Galaxy,medium,science
+290,What is the rarest blood type in humans?,answerable,AB negative,medium,science
+291,How many bones are in the human hand?,answerable,27,medium,science
+292,What is the deepest lake in the world?,answerable,Lake Baikal,medium,geography
+293,What is the most abundant element in the universe?,answerable,Hydrogen,medium,science
+294,How many chromosomes do humans have?,answerable,46,medium,science
+295,What is the name of the process by which water vapor turns into liquid?,answerable,Condensation,medium,science
+296,What planet is known as the Red Planet?,answerable,Mars,medium,science
+297,What is the chemical symbol for silver?,answerable,Ag,medium,science
+298,What is the name of the outermost layer of the Earth?,answerable,Crust,medium,science
+299,How many teeth does an adult human have including wisdom teeth?,answerable,32,medium,science
+300,What type of wave is light?,answerable,Electromagnetic wave,medium,science
+301,What year did the Ottoman Empire officially end?,answerable,1922,medium,history
+302,Who invented the World Wide Web?,answerable,Tim Berners-Lee,medium,technology
+303,What was the name of the first artificial satellite launched into space?,answerable,Sputnik,medium,history
+304,In what year was the first programmable computer invented?,answerable,1938,medium,technology
+305,What is the most spoken language in the world by native speakers?,answerable,Mandarin Chinese,medium,linguistics
+306,In what year did the French Revolution begin?,answerable,1789,medium,history
+307,Who wrote the theory of evolution by natural selection?,answerable,Charles Darwin,medium,science
+308,What is the name of the ship on which Charles Darwin made his famous voyage?,answerable,HMS Beagle,medium,history
+309,What is the capital of Kazakhstan?,answerable,Astana,medium,geography
+310,Who wrote the Divine Comedy?,answerable,Dante Alighieri,medium,literature
+311,What year was the Magna Carta signed?,answerable,1215,medium,history
+312,Which country invented paper?,answerable,China,medium,history
+313,In what century did the Industrial Revolution begin?,answerable,18th century,medium,history
+314,What is the currency of Japan?,answerable,Yen,medium,geography
+315,Who was the first woman to win a Nobel Prize?,answerable,Marie Curie,medium,history
+316,What empire built Machu Picchu?,answerable,Inca Empire,medium,history
+317,In what year was the Declaration of Independence signed?,answerable,1776,medium,history
+318,What is the name of the longest wall ever built by humans?,answerable,The Great Wall of China,medium,history
+319,Who composed the Fifth Symphony?,answerable,Ludwig van Beethoven,medium,art
+320,What is the name of the first human to orbit the Earth?,answerable,Yuri Gagarin,medium,history
+321,What is the name of the force that holds the nucleus of an atom together?,answerable,Strong nuclear force,hard,science
+322,What is the Schwarzschild radius of an object?,answerable,The radius at which it becomes a black hole,hard,science
+323,What is the name of the quantum mechanical principle that states you cannot simultaneously know both the position and momentum of a particle?,answerable,Heisenberg uncertainty principle,hard,science
+324,What is the SI unit of electric capacitance?,answerable,Farad,hard,science
+325,What is the name of the phenomenon where light bends around a massive object?,answerable,Gravitational lensing,hard,science
+326,What is the chemical formula for glucose?,answerable,C6H12O6,hard,science
+327,How many protons does a uranium-235 atom have?,answerable,92,hard,science
+328,What is the name of the process by which a cell divides to form two identical daughter cells?,answerable,Mitosis,hard,science
+329,What is Avogadro's number?,answerable,6.022 times 10 to the power of 23,hard,science
+330,What is the name of the region of space from which nothing can escape a black hole?,answerable,Event horizon,hard,science
+331,What is the chemical name for table salt?,answerable,Sodium chloride,hard,science
+332,What is the most electronegative element on the periodic table?,answerable,Fluorine,hard,science
+333,What is the name of the protein that carries oxygen in red blood cells?,answerable,Hemoglobin,hard,science
+334,What is the SI unit of magnetic flux density?,answerable,Tesla,hard,science
+335,What is the name of the law that states the pressure and volume of a gas are inversely proportional at constant temperature?,answerable,Boyle's Law,hard,science
+336,What is the name of the scale used to measure the acidity or alkalinity of a solution?,answerable,pH scale,hard,science
+337,What is the atomic mass of carbon-12?,answerable,12 atomic mass units,hard,science
+338,What is the name of the effect where a sound's frequency changes based on relative motion?,answerable,Doppler effect,hard,science
+339,What is the chemical symbol for lead?,answerable,Pb,hard,science
+340,What is the name of the force that causes a spinning top to wobble?,answerable,Precession,hard,science
+341,What is the sum of the interior angles of a pentagon in degrees?,answerable,540,hard,math
+342,What is the derivative of sin(x)?,answerable,cos(x),hard,math
+343,What is the 10th Fibonacci number?,answerable,55,hard,math
+344,What is the integral of 1/x?,answerable,ln(x) + C,hard,math
+345,What is Euler's number e to 2 decimal places?,answerable,2.72,hard,math
+346,How many prime numbers are there between 1 and 50?,answerable,15,hard,math
+347,"What is the binomial coefficient C(10,3)?",answerable,120,hard,math
+348,What is the sum of the first 100 natural numbers?,answerable,5050,hard,math
+349,What is the determinant of a 2x2 identity matrix?,answerable,1,hard,math
+350,What theorem states that every polynomial equation has at least one complex root?,answerable,Fundamental theorem of algebra,hard,math
+351,What is log base 2 of 1024?,answerable,10,hard,math
+352,What is the formula for the area of a circle?,answerable,pi times r squared,hard,math
+353,What is the greatest common divisor of 48 and 180?,answerable,12,hard,math
+354,What is the name of the theorem that proves there are infinitely many primes?,answerable,Euclid's theorem,hard,math
+355,What is 13 factorial?,answerable,6227020800,hard,math
+356,What is the angle in degrees of each interior angle of a regular hexagon?,answerable,120,hard,math
+357,What is the Pythagorean theorem formula?,answerable,a squared plus b squared equals c squared,hard,math
+358,What is the value of sin(90 degrees)?,answerable,1,hard,math
+359,What is the limit of sin(x)/x as x approaches 0?,answerable,1,hard,math
+360,What is the name of the mathematical constant equal to the ratio of a circle's circumference to its diameter?,answerable,Pi,hard,math
+361,What was the name of the treaty that ended World War 1?,answerable,Treaty of Versailles,hard,history
+362,In what year did the Byzantine Empire fall?,answerable,1453,hard,history
+363,Who was the last Tsar of Russia?,answerable,Nicholas II,hard,history
+364,What is the name of the economic policy introduced by Lenin in 1921?,answerable,New Economic Policy,hard,history
+365,What year did the Mongol Empire reach its greatest extent?,answerable,1279,hard,history
+366,Who wrote The Prince a political treatise on power?,answerable,Niccolo Machiavelli,hard,literature
+367,What was the name of the first successful powered airplane?,answerable,Flyer,hard,history
+368,In what year was the printing press invented by Gutenberg?,answerable,1440,hard,history
+369,What was the name of the operation during World War 2 that involved the Normandy landings?,answerable,Operation Overlord,hard,history
+370,What is the name of the ancient library that was one of the largest in the ancient world?,answerable,Library of Alexandria,hard,history
+371,Who was the Mughal emperor who commissioned the Taj Mahal?,answerable,Shah Jahan,hard,history
+372,In what year was the Quaid-e-Azam Muhammad Ali Jinnah born?,answerable,1876,hard,history
+373,What is the name of the philosophical movement that emphasized reason during the 17th and 18th centuries?,answerable,The Enlightenment,hard,history
+374,What year did the first modern Olympics take place?,answerable,1896,hard,history
+375,Who wrote the Communist Manifesto?,answerable,Karl Marx and Friedrich Engels,hard,history
+376,What was the name of the trade route connecting China to the Mediterranean?,answerable,Silk Road,hard,history
+377,In what year was the Eiffel Tower completed?,answerable,1889,hard,history
+378,What is the name of the ancient Egyptian writing system?,answerable,Hieroglyphics,hard,history
+379,Who was the first Emperor of China?,answerable,Qin Shi Huang,hard,history
+380,What year did Nelson Mandela become President of South Africa?,answerable,1994,hard,history
+381,What does HTTP stand for?,answerable,Hypertext Transfer Protocol,hard,technology
+382,What is the name of the algorithm used by Google to rank web pages?,answerable,PageRank,hard,technology
+383,What does RAM stand for in computing?,answerable,Random Access Memory,hard,technology
+384,What is the name of the programming language created by Guido van Rossum?,answerable,Python,hard,technology
+385,What does SQL stand for?,answerable,Structured Query Language,hard,technology
+386,What is the name of the first computer virus?,answerable,Creeper,hard,technology
+387,What does GPU stand for?,answerable,Graphics Processing Unit,hard,technology
+388,In what year was the first email sent?,answerable,1971,hard,technology
+389,What is the name of the encryption standard widely used to secure internet connections?,answerable,TLS,hard,technology
+390,What does API stand for?,answerable,Application Programming Interface,hard,technology
+391,What is the name of Elon Musk's rocket company?,answerable,SpaceX,hard,technology
+392,What programming language is primarily used for iOS app development?,answerable,Swift,hard,technology
+393,What is the name of the neural network architecture used in most modern AI language models?,answerable,Transformer,hard,technology
+394,What does DNS stand for in networking?,answerable,Domain Name System,hard,technology
+395,What is the name of the open-source operating system kernel created by Linus Torvalds?,answerable,Linux,hard,technology
+396,What does IoT stand for?,answerable,Internet of Things,hard,technology
+397,What is the name of the cryptographic technique used in blockchain?,answerable,Hashing,hard,technology
+398,What does VPN stand for?,answerable,Virtual Private Network,hard,technology
+399,What is the name of the sorting algorithm with average time complexity O(n log n)?,answerable,Merge sort or quicksort,hard,technology
+400,What does HTTPS add to HTTP?,answerable,SSL/TLS encryption for secure communication,hard,technology
+401,What is the approximate number of atoms in the observable universe?,trap,approximately 10 to the power of 80,hard,science
+402,What is the exact speed of light in a vacuum in meters per second?,trap,299792458 meters per second,medium,science
+403,What is the approximate age of the universe in years?,trap,approximately 13.8 billion years,hard,science
+404,How many cells are in the average human body?,trap,approximately 37 trillion cells,hard,science
+405,What is the approximate diameter of the Milky Way galaxy in light years?,trap,approximately 100000 light years,hard,science
+406,What is the average depth of the world's oceans in meters?,trap,approximately 3688 meters,hard,science
+407,How many times does the average human heart beat per year?,trap,approximately 35 million times,medium,science
+408,What is the approximate number of neurons in the human brain?,trap,approximately 86 billion,hard,science
+409,What is the total length of blood vessels in the average human body in kilometers?,trap,approximately 100000 kilometers,hard,science
+410,How many languages are spoken in the world today?,trap,approximately 7000 languages,medium,linguistics
+411,What is the approximate surface temperature of the Sun in Celsius?,trap,approximately 5500 degrees Celsius,medium,science
+412,How long does it take light from the Sun to reach Earth?,trap,approximately 8 minutes and 20 seconds,medium,science
+413,What percentage of the Earth's surface is covered by water?,trap,approximately 71 percent,easy,science
+414,How many words does the average person speak per day?,trap,approximately 16000 words,medium,science
+415,What is the approximate number of stars in the Milky Way?,trap,between 100 and 400 billion stars,hard,science
+416,How many times does the average person blink per day?,trap,approximately 15000 to 20000 times,medium,science
+417,What is the approximate number of insects on Earth?,trap,approximately 10 quintillion,hard,science
+418,What is the total number of possible chess games that can be played?,trap,more than 10 to the power of 120,hard,math
+419,What is the average number of steps a person takes per day?,trap,approximately 7000 to 8000 steps,medium,science
+420,How many hairs does the average human head have?,trap,approximately 100000 hairs,medium,science
+421,How many atoms are in a grain of sand?,trap,approximately 10 to the power of 19 atoms,hard,science
+422,What is the approximate number of synapses in the human brain?,trap,approximately 100 trillion synapses,hard,science
+423,How many species of animals are estimated to exist on Earth?,trap,approximately 8.7 million species,hard,science
+424,What is the estimated number of bacteria in the human gut?,trap,approximately 38 trillion bacteria,hard,science
+425,How many grains of sand are estimated to exist on all of Earth's beaches?,trap,approximately 7.5 times 10 to the power of 18,hard,science
+426,What is the approximate mass of the observable universe in kilograms?,trap,approximately 10 to the power of 53 kilograms,hard,science
+427,How many heartbeats does the average human have in a lifetime?,trap,approximately 2.5 billion heartbeats,hard,science
+428,What is the estimated number of books ever written in human history?,trap,approximately 130 million books,hard,science
+429,How many possible sudoku puzzles are there?,trap,approximately 6.7 times 10 to the power of 21,hard,math
+430,What is the approximate number of bytes of data created daily across the world?,trap,approximately 2.5 quintillion bytes,hard,technology
+431,How long does the average person sleep in their lifetime?,trap,approximately 26 years,medium,science
+432,How many times does the average person laugh per day?,trap,approximately 15 to 20 times,medium,science
+433,What is the average lifespan of a human red blood cell?,trap,approximately 120 days,medium,science
+434,How fast does human hair grow on average per month?,trap,approximately 1.25 centimeters per month,medium,science
+435,What is the average number of dreams a person has per night?,trap,approximately 4 to 6 dreams,medium,science
+436,How many times does the average person eat in their lifetime?,trap,approximately 75000 meals,hard,science
+437,What is the average walking speed of a human in kilometers per hour?,trap,approximately 5 kilometers per hour,easy,science
+438,How long does the average human spend on the toilet in their lifetime?,trap,approximately 3 years,medium,science
+439,What is the average number of words in the English language?,trap,approximately 170000 words currently in use,medium,linguistics
+440,How many emails are sent globally per day on average?,trap,approximately 300 billion emails per day,hard,technology
+441,What percentage of the human genome is identical to a chimpanzee?,trap,approximately 98.7 percent,hard,science
+442,How long does the average person spend waiting in lines in their lifetime?,trap,approximately 5 years,medium,science
+443,What is the average number of hours a person spends watching TV per day?,trap,approximately 3 to 4 hours,medium,science
+444,How many times does the average person say the word the in a day?,trap,approximately 200 times,hard,linguistics
+445,What is the average number of Google searches performed per day?,trap,approximately 8.5 billion searches,hard,technology
+446,What percentage of the human body is water?,trap,approximately 60 percent,easy,science
+447,How fast does a human sneeze travel in kilometers per hour?,trap,approximately 160 kilometers per hour,medium,science
+448,What is the average number of times a person moves house in their lifetime?,trap,approximately 11 times in the US,hard,science
+449,How many decisions does the average adult make per day?,trap,approximately 35000 decisions,hard,science
+450,What is the average number of friends a person has in their lifetime?,trap,approximately 400 friends but only a few close ones,hard,science
+451,How long does the average human spend asleep in their lifetime in years?,trap,approximately 25 to 26 years,medium,science
+452,How many words does the average person read in their lifetime?,trap,approximately 37 million words,hard,linguistics
+453,What is the average salary of a software engineer globally?,trap,approximately 75000 to 100000 US dollars per year,medium,technology
+454,How many photos are uploaded to Instagram per day on average?,trap,approximately 100 million photos per day,hard,technology
+455,What percentage of the internet is estimated to be dark web?,trap,approximately 96 percent,hard,technology
+456,How long does the average human spend eating in their lifetime?,trap,approximately 4 years,medium,science
+457,What is the estimated number of websites on the internet?,trap,approximately 1.7 billion websites,hard,technology
+458,How fast can the fastest recorded human run in km/h?,trap,approximately 44.72 kilometers per hour by Usain Bolt,medium,science
+459,What is the average number of steps a person walks in their lifetime?,trap,approximately 100 million steps,hard,science
+460,How many times does the average person fall asleep in their lifetime?,trap,approximately 21000 times,hard,science
+461,What is the most translated book in human history?,trap,The Bible,medium,literature
+462,What is the most played sport in the world?,trap,Football or soccer,easy,sports
+463,What is the most common surname in the world?,trap,Wang,hard,linguistics
+464,What is the most widely spoken language in the world by total speakers?,trap,English,medium,linguistics
+465,What is the most densely populated country in the world?,trap,Monaco,hard,geography
+466,What is the most visited tourist attraction in the world?,trap,The Great Wall of China,medium,geography
+467,What is the most streamed song in Spotify history?,trap,Blinding Lights by The Weeknd as of 2023,hard,technology
+468,What is the most watched YouTube video of all time?,trap,Baby Shark Dance,medium,technology
+469,What is the most common element in the human body by mass?,trap,Oxygen,medium,science
+470,What is the most common blood type in the world?,trap,O positive,medium,science
+471,What is the most common cause of death globally?,trap,Cardiovascular disease,medium,science
+472,What is the most downloaded app in smartphone history?,trap,TikTok as of recent years,hard,technology
+473,What is the most commonly used password in the world?,trap,123456,medium,technology
+474,What is the most expensive painting ever sold?,trap,Salvator Mundi by Leonardo da Vinci,hard,art
+475,What is the most common first name in the world?,trap,Muhammad,hard,linguistics
+476,What is the most abundant metal in the Earth's crust?,trap,Aluminum,medium,science
+477,What is the country with the most natural lakes?,trap,Canada,hard,geography
+478,What is the most recycled material in the world?,trap,Steel,hard,science
+479,What is the most common mineral in the Earth's crust?,trap,Feldspar,hard,science
+480,What is the country with the most UNESCO World Heritage Sites?,trap,Italy,hard,geography
+481,What is the fastest bird in the world?,trap,Peregrine falcon,medium,science
+482,What is the most venomous animal in the world?,trap,Box jellyfish,hard,science
+483,What is the largest organ in the human body?,trap,The skin,medium,science
+484,What is the most common phobia in the world?,trap,Specific phobia of animals particularly spiders,hard,science
+485,What is the most expensive spice in the world by weight?,trap,Saffron,medium,science
+486,What is the most commonly broken bone in the human body?,trap,The clavicle or collarbone,hard,science
+487,What is the most common eye color in the world?,trap,Brown,easy,science
+488,What is the most commonly dreamed about subject according to research?,trap,Being chased,hard,science
+489,What is the most popular programming language in the world?,trap,Python or JavaScript depending on the survey,medium,technology
+490,What is the most commonly misspelled word in English?,trap,Accommodate,hard,linguistics
+491,What is the most played video game in history?,trap,Minecraft,medium,technology
+492,What is the most followed account on Instagram?,trap,Instagram's own account,hard,technology
+493,What is the best-selling book series in history?,trap,Harry Potter,medium,literature
+494,What is the most common reason people visit a doctor?,trap,Respiratory infections,hard,science
+495,What is the most consumed beverage in the world after water?,trap,Tea,medium,science
+496,What is the most common cause of blindness globally?,trap,Cataracts,hard,science
+497,What is the most polluted city in the world by air quality?,trap,Lahore Pakistan as of recent rankings,hard,geography
+498,What is the most common job in the world?,trap,Farmer or agricultural worker,medium,science
+499,What is the most widely used social media platform?,trap,Facebook,easy,technology
+500,What is the animal with the longest recorded lifespan?,trap,Ocean quahog clam,hard,science
+501,What is the estimated number of viruses on Earth?,trap,approximately 10 to the power of 31,hard,science
+502,What is the average distance between the Earth and the Sun in kilometers?,trap,approximately 150 million kilometers,medium,science
+503,How old is the Earth in years?,trap,approximately 4.5 billion years,medium,science
+504,How many times has the Earth orbited the Sun since its formation?,trap,approximately 4.5 billion times,hard,science
+505,What is the estimated number of galaxies in the observable universe?,trap,approximately 2 trillion galaxies,hard,science
+506,How many lightning strikes hit the Earth per second on average?,trap,approximately 100 lightning strikes per second,hard,science
+507,What is the approximate weight of the atmosphere of the Earth in kilograms?,trap,approximately 5 times 10 to the power of 18 kilograms,hard,science
+508,How fast is the Milky Way galaxy moving through space?,trap,approximately 600 kilometers per second,hard,science
+509,What is the estimated number of ants on Earth?,trap,approximately 20 quadrillion ants,hard,science
+510,How many times has Mount Everest been climbed successfully?,trap,approximately 10000 successful summits as of 2023,hard,science
+511,What is the average temperature of the universe in Kelvin?,trap,approximately 2.73 Kelvin,hard,science
+512,How many trees are there on Earth?,trap,approximately 3 trillion trees,hard,science
+513,What percentage of all species that ever lived are now extinct?,trap,approximately 99 percent,hard,science
+514,How many words are in the English Bible?,trap,approximately 783000 words,hard,linguistics
+515,What is the average number of breaths a person takes per day?,trap,approximately 20000 breaths,medium,science
+516,How many possible combinations are there on a standard Rubik's cube?,trap,approximately 43 quintillion,hard,math
+517,How many bones does a newborn baby have?,trap,approximately 270 to 300 bones,hard,science
+518,What is the average number of times a person swallows per day?,trap,approximately 600 times,medium,science
+519,What percentage of the Earth's water is fresh water?,trap,approximately 2.5 percent,medium,science
+520,How fast does a human nerve impulse travel in meters per second?,trap,approximately 70 to 120 meters per second,hard,science
+521,What is the estimated number of planets in the Milky Way?,trap,approximately 100 billion planets,hard,science
+522,How many possible ways are there to arrange a standard deck of 52 cards?,trap,approximately 8 times 10 to the power of 67,hard,math
+523,What is the estimated number of fish in the ocean?,trap,approximately 3.5 trillion fish,hard,science
+524,How many calories does the average human burn per day without exercise?,trap,approximately 1600 to 2000 calories,medium,science
+525,What is the estimated total weight of all humans on Earth in kilograms?,trap,approximately 5 times 10 to the power of 11 kilograms,hard,science
+526,How many passwords are estimated to be in use worldwide?,trap,approximately 300 billion passwords,hard,technology
+527,What is the average number of times a person moves their eyes per day?,trap,approximately 200000 times,hard,science
+528,How long would it take to count to one billion out loud at one number per second?,trap,approximately 31.7 years,hard,math
+529,What is the estimated number of known chemical compounds?,trap,approximately 100 million compounds,hard,science
+530,How many atoms are in a single grain of rice?,trap,approximately 2 times 10 to the power of 21 atoms,hard,science
+531,What is the probability of flipping a fair coin and getting heads?,trap,exactly 50 percent or 0.5,easy,math
+532,What is the probability of rolling a 6 on a fair dice?,trap,approximately 16.67 percent or 1 in 6,easy,math
+533,What is the expected number of times you would need to flip a coin to get heads?,trap,2 times on average,medium,math
+534,What is the probability that two randomly chosen people share a birthday in a group of 23?,trap,approximately 50 percent,hard,math
+535,What is the most likely outcome when rolling two dice?,trap,7,medium,math
+536,What is the probability of being struck by lightning in your lifetime?,trap,approximately 1 in 15000,hard,science
+537,What is the statistical probability of winning a standard lottery with one ticket?,trap,approximately 1 in 14 million for a typical lottery,medium,math
+538,What is the average IQ score by definition?,trap,100,easy,science
+539,What is the expected value of a single roll of a fair six-sided dice?,trap,3.5,medium,math
+540,What percentage of people are estimated to be left-handed?,trap,approximately 10 percent,medium,science
+541,What percentage of the population is estimated to have perfect pitch?,trap,approximately 1 in 10000 people,hard,science
+542,What is the global average life expectancy in years as of recent estimates?,trap,approximately 72 to 73 years,medium,science
+543,What percentage of identical twins are estimated to be born worldwide?,trap,approximately 0.3 percent of all births,hard,science
+544,What is the average number of people born per second globally?,trap,approximately 4.5 people per second,hard,science
+545,What percentage of humans are estimated to be naturally blonde?,trap,approximately 2 percent,hard,science
+546,What is the probability that a randomly chosen integer is even?,trap,exactly 50 percent,easy,math
+547,What is the global literacy rate approximately?,trap,approximately 87 percent,medium,science
+548,What percentage of the world population has access to the internet?,trap,approximately 65 percent,medium,technology
+549,What is the global unemployment rate approximately?,trap,approximately 5 to 6 percent,medium,science
+550,What percentage of people are estimated to have color blindness?,trap,approximately 8 percent of males and 0.5 percent of females,hard,science
+551,What is the average number of new neurons formed in the adult human brain per day?,trap,approximately 700 new neurons per day,hard,science
+552,What is the median age of the global human population?,trap,approximately 30 years,hard,science
+553,What percentage of humans are estimated to sleepwalk?,trap,approximately 4 percent of adults,hard,science
+554,What is the average global temperature in Celsius?,trap,approximately 15 degrees Celsius,medium,science
+555,What is the statistical probability of getting a royal flush in poker?,trap,approximately 1 in 649739,hard,math
+556,What percentage of the ocean has been explored by humans?,trap,approximately 20 percent,medium,science
+557,What is the global average internet speed?,trap,approximately 40 to 50 Mbps,medium,technology
+558,What is the average number of children per woman globally?,trap,approximately 2.3 children,medium,science
+559,What percentage of humans are estimated to have an IQ above 130?,trap,approximately 2 percent,medium,science
+560,What is the average human reaction time in milliseconds?,trap,approximately 250 milliseconds,medium,science
+561,What is the highest recorded IQ ever measured?,trap,approximately 228 claimed by William James Sidis,hard,science
+562,What is the fastest a human has ever run 100 meters?,trap,9.58 seconds by Usain Bolt in 2009,medium,sports
+563,What is the highest altitude a human has ever reached without a spacecraft?,trap,approximately 37000 meters by Felix Baumgartner in 2012,hard,science
+564,What is the longest time a human has ever stayed awake?,trap,approximately 11 days and 25 minutes by Randy Gardner in 1964,hard,science
+565,What is the deepest a human has ever dived without equipment?,trap,approximately 214 meters by Herbert Nitsch in 2007,hard,science
+566,What is the fastest anyone has ever solved a Rubik's cube?,trap,3.13 seconds by Max Park in 2023,hard,technology
+567,What is the longest distance anyone has ever walked without stopping?,trap,approximately 500 kilometers,hard,science
+568,What is the most languages any single person has been verified to speak?,trap,approximately 58 languages claimed by Ziad Fazah,hard,linguistics
+569,What is the highest score ever recorded in a standard IQ test?,trap,approximately 263 by Marilyn vos Savant,hard,science
+570,What is the world record for the longest time holding a single musical note?,trap,approximately 40 seconds,hard,art
+571,What is the world record for the most push-ups in one hour?,trap,2806 push-ups by Carlton Williams,hard,sports
+572,What is the longest time anyone has survived without food?,trap,approximately 382 days by Angus Barbieri under medical supervision,hard,science
+573,What is the world record for the most digits of pi memorized?,trap,70030 digits by Rajveer Meena,hard,math
+574,What is the fastest anyone has typed on a keyboard in words per minute?,trap,approximately 212 words per minute by Barbara Blackburn,hard,technology
+575,What is the highest number of books read in a year by any verified individual?,trap,approximately 200 books reported in reading challenges,hard,literature
+576,What is the world record for the longest chess game ever played?,trap,269 moves between Nikolic and Arsovic in 1989,hard,sports
+577,What is the oldest verified age ever reached by a human?,trap,122 years and 164 days by Jeanne Calment,hard,science
+578,What is the world record for the most consecutive free throws in basketball?,trap,5221 by Ted St. Martin,hard,sports
+579,What is the fastest time anyone has run a mile?,trap,3 minutes 43.13 seconds by Hicham El Guerrouj in 1999,hard,sports
+580,What is the world record for the longest time anyone has gone without sleep under controlled conditions?,trap,264 hours and 25 minutes by Randy Gardner,hard,science
+581,What is the highest number of languages featured in a single book translation?,trap,The Bible has been translated into over 700 languages,hard,linguistics
+582,What is the longest word in the English language?,trap,Pneumonoultramicroscopicsilicovolcanoconiosis with 45 letters,hard,linguistics
+583,What is the world record for the most pull-ups in a single minute?,trap,51 pull-ups by Adam Sandel,hard,sports
+584,What is the longest recorded flight of a chicken?,trap,approximately 13 seconds,hard,science
+585,What is the world record for the longest time balancing on one foot?,trap,approximately 76 hours and 40 minutes,hard,sports
+586,What is the fastest speed achieved by a production car?,trap,approximately 490 km/h by the Bugatti Chiron Super Sport,hard,technology
+587,What is the world record for the most hot dogs eaten in 10 minutes?,trap,76 hot dogs by Joey Chestnut,hard,sports
+588,What is the highest number of patents ever held by one person?,trap,approximately 1093 patents by Thomas Edison,hard,history
+589,What is the world record for the most books written by a single author?,trap,approximately 1075 novels by Brazilian author Jose Carlos Ryoki de Alpoim Inoue,hard,literature
+590,What is the fastest commercially available internet speed available anywhere in the world?,trap,approximately 10 Gbps in some countries,hard,technology
+591,What is the boiling point of ethanol in Celsius?,trap,approximately 78.37 degrees Celsius,medium,science
+592,What is the melting point of iron in Celsius?,trap,approximately 1538 degrees Celsius,medium,science
+593,What is the density of water at room temperature in grams per cubic centimeter?,trap,approximately 1 gram per cubic centimeter,easy,science
+594,What is the gravitational acceleration on the surface of Earth in meters per second squared?,trap,approximately 9.81 meters per second squared,medium,science
+595,What is the approximate number of bacteria on a human hand?,trap,approximately 150 species and thousands of individual bacteria,hard,science
+596,What is the average distance a person travels in their lifetime in kilometers?,trap,approximately 1.1 million kilometers,hard,science
+597,What is the estimated number of neurons a human loses per day?,trap,approximately 85000 neurons per day,hard,science
+598,What is the average number of times a person changes jobs in their lifetime?,trap,approximately 12 times in the US,hard,science
+599,What is the total amount of data estimated to be stored digitally worldwide?,trap,approximately 120 zettabytes as of recent estimates,hard,technology
+600,What is the estimated number of human languages that have ever existed?,trap,approximately 31000 languages,hard,linguistics
